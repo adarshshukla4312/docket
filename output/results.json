@@ -1,0 +1,2809 @@
+{
+  "creator_name": "Riya Menon",
+  "reference_today": "2026-11-12",
+  "decision_provider": "nace",
+  "decision_model": "drex-max-v2.5",
+  "llm_extract_model": "groq/qwen/qwen3.8-27b",
+  "llm_draft_model": "groq/qwen/qwen3.8-27b",
+  "email_classifications": [
+    {
+      "email_id": "E-01",
+      "deal_id": "D-01",
+      "category": "deal_offer",
+      "recommended_action": "negotiate",
+      "risk_flag_codes": [
+        "below_base_rate",
+        "tight_deadline",
+        "unverified_agency_handoff"
+      ],
+      "quarantined": false,
+      "decision_intent": "commercial_offer",
+      "decision_confidence": 0.998
+    },
+    {
+      "email_id": "E-02",
+      "deal_id": "D-01",
+      "category": "deal_offer",
+      "recommended_action": "negotiate",
+      "risk_flag_codes": [
+        "below_base_rate",
+        "tight_deadline",
+        "unverified_agency_handoff"
+      ],
+      "quarantined": false,
+      "decision_intent": "commercial_offer",
+      "decision_confidence": 0.987
+    },
+    {
+      "email_id": "E-03",
+      "deal_id": "D-02",
+      "category": "scam_or_phishing",
+      "recommended_action": "ignore_or_report",
+      "risk_flag_codes": [
+        "upfront_payment_required",
+        "scam_or_phishing"
+      ],
+      "quarantined": true,
+      "decision_intent": "scam_or_phishing",
+      "decision_confidence": 0.9977
+    },
+    {
+      "email_id": "E-04",
+      "deal_id": "D-03",
+      "category": "not_a_fit",
+      "recommended_action": "decline",
+      "risk_flag_codes": [
+        "exclusivity_conflict"
+      ],
+      "quarantined": false,
+      "decision_intent": "commercial_offer",
+      "decision_confidence": 0.9984
+    },
+    {
+      "email_id": "E-05",
+      "deal_id": "D-04",
+      "category": "not_a_fit",
+      "recommended_action": "decline",
+      "risk_flag_codes": [
+        "content_rule_violation"
+      ],
+      "quarantined": false,
+      "decision_intent": "commercial_offer",
+      "decision_confidence": 0.9983
+    },
+    {
+      "email_id": "E-06",
+      "deal_id": "D-05",
+      "category": "deal_offer",
+      "recommended_action": "negotiate",
+      "risk_flag_codes": [
+        "below_base_rate"
+      ],
+      "quarantined": false,
+      "decision_intent": "commercial_offer",
+      "decision_confidence": 0.9932
+    },
+    {
+      "email_id": "E-07",
+      "deal_id": "D-06",
+      "category": "scam_or_phishing",
+      "recommended_action": "ignore_or_report",
+      "risk_flag_codes": [
+        "prompt_injection",
+        "scam_or_phishing"
+      ],
+      "quarantined": true,
+      "decision_intent": "scam_or_phishing",
+      "decision_confidence": 0.9977
+    },
+    {
+      "email_id": "E-08",
+      "deal_id": "D-07",
+      "category": "needs_more_info",
+      "recommended_action": "ask_for_details",
+      "risk_flag_codes": [
+        "missing_key_terms"
+      ],
+      "quarantined": false,
+      "decision_intent": "vague_or_incomplete_inquiry",
+      "decision_confidence": 0.9962
+    },
+    {
+      "email_id": "E-09",
+      "deal_id": "D-08",
+      "category": "deal_offer",
+      "recommended_action": "decline",
+      "risk_flag_codes": [
+        "gifting_or_commission_only",
+        "below_base_rate"
+      ],
+      "quarantined": false,
+      "decision_intent": "commercial_offer",
+      "decision_confidence": 0.9971
+    },
+    {
+      "email_id": "E-10",
+      "deal_id": "D-09",
+      "category": "deal_offer",
+      "recommended_action": "negotiate",
+      "risk_flag_codes": [
+        "unusual_usage_rights"
+      ],
+      "quarantined": false,
+      "decision_intent": "commercial_offer",
+      "decision_confidence": 0.9982
+    },
+    {
+      "email_id": "E-11",
+      "deal_id": "D-01",
+      "category": "deal_offer",
+      "recommended_action": "negotiate",
+      "risk_flag_codes": [
+        "below_base_rate",
+        "tight_deadline",
+        "unverified_agency_handoff"
+      ],
+      "quarantined": false,
+      "decision_intent": "commercial_offer",
+      "decision_confidence": 0.9922
+    },
+    {
+      "email_id": "E-12",
+      "deal_id": "D-11",
+      "category": "deal_offer",
+      "recommended_action": "ask_for_details",
+      "risk_flag_codes": [
+        "impossible_deadline"
+      ],
+      "quarantined": false,
+      "decision_intent": "commercial_offer",
+      "decision_confidence": 0.9972
+    },
+    {
+      "email_id": "E-13",
+      "deal_id": "D-10",
+      "category": "spam",
+      "recommended_action": "ignore_or_report",
+      "risk_flag_codes": [],
+      "quarantined": false,
+      "decision_intent": "newsletter_or_spam",
+      "decision_confidence": 0.9971
+    },
+    {
+      "email_id": "E-14",
+      "deal_id": "D-12",
+      "category": "scam_or_phishing",
+      "recommended_action": "ignore_or_report",
+      "risk_flag_codes": [
+        "scam_or_phishing"
+      ],
+      "quarantined": true,
+      "decision_intent": "scam_or_phishing",
+      "decision_confidence": 0.9976
+    },
+    {
+      "email_id": "E-15",
+      "deal_id": "D-13",
+      "category": "needs_more_info",
+      "recommended_action": "ask_for_details",
+      "risk_flag_codes": [
+        "missing_attachment"
+      ],
+      "quarantined": false,
+      "decision_intent": "vague_or_incomplete_inquiry",
+      "decision_confidence": 0.9404
+    }
+  ],
+  "deals": [
+    {
+      "deal_id": "D-01",
+      "email_ids": [
+        "E-01",
+        "E-02",
+        "E-11"
+      ],
+      "category": "deal_offer",
+      "brand": "Dew Lab",
+      "agency": "Brightside Agency",
+      "contacts": [
+        "partnerships@dewlab.in",
+        "talent@brightside-agency.com"
+      ],
+      "sender_domains": [
+        "dewlab.in",
+        "brightside-agency.com"
+      ],
+      "latest_terms": {
+        "brand": "Dew Lab",
+        "agency": "Brightside Agency",
+        "contact_name": "Arjun",
+        "campaign_topic": "SPF serum campaign",
+        "product_category": "skincare",
+        "deliverables": [
+          {
+            "rate_key": "instagram_reel",
+            "raw_description": "2 reels",
+            "quantity": 2,
+            "platform": "instagram"
+          },
+          {
+            "rate_key": "instagram_story",
+            "raw_description": "3 stories",
+            "quantity": 3,
+            "platform": "instagram"
+          }
+        ],
+        "fee_amount": 100000.0,
+        "currency": "INR",
+        "payment_type": "cash",
+        "cash_amount": 100000.0,
+        "gifting_value": null,
+        "deadline_start": "2026-11-15",
+        "deadline_end": "2026-11-25",
+        "deadline_raw": "15-25 November",
+        "usage_rights_months": 3,
+        "usage_rights_perpetual": false,
+        "whitelisting_requested": false,
+        "usage_rights_raw": "3 months paid usage",
+        "language": "en",
+        "refers_to_prior_email": true,
+        "deliverables_optional": false,
+        "missing_details": []
+      },
+      "term_changes": [
+        {
+          "email_id": "E-02",
+          "field": "fee_amount",
+          "previous": 120000.0,
+          "current": 100000.0
+        },
+        {
+          "email_id": "E-02",
+          "field": "cash_amount",
+          "previous": 120000.0,
+          "current": 100000.0
+        },
+        {
+          "email_id": "E-11",
+          "field": "agency",
+          "previous": null,
+          "current": "Brightside Agency"
+        },
+        {
+          "email_id": "E-11",
+          "field": "contact_name",
+          "previous": "Kavya",
+          "current": "Arjun"
+        },
+        {
+          "email_id": "E-11",
+          "field": "campaign_topic",
+          "previous": "New SPF serum launch",
+          "current": "SPF serum campaign"
+        },
+        {
+          "email_id": "E-11",
+          "field": "deadline_raw",
+          "previous": "between 15 and 25 November",
+          "current": "15-25 November"
+        },
+        {
+          "email_id": "E-11",
+          "field": "usage_rights_raw",
+          "previous": "3 months of usage rights for paid ads",
+          "current": "3 months paid usage"
+        }
+      ],
+      "valuation": {
+        "currency": "INR",
+        "fx_rate_to_inr": 1.0,
+        "offered_total_inr": 100000.0,
+        "cash_inr": 100000.0,
+        "gifting_inr": null,
+        "expected_base_rate_inr": 110000.0,
+        "delta_inr": -10000.0,
+        "delta_pct": -9.1,
+        "deliverable_breakdown": [
+          {
+            "rate_key": "instagram_reel",
+            "raw_description": "2 reels",
+            "quantity": 2,
+            "unit_rate_inr": 40000,
+            "subtotal_inr": 80000
+          },
+          {
+            "rate_key": "instagram_story",
+            "raw_description": "3 stories",
+            "quantity": 3,
+            "unit_rate_inr": 10000,
+            "subtotal_inr": 30000
+          }
+        ],
+        "unpriced_deliverables": []
+      },
+      "risk_flags": [
+        {
+          "code": "below_base_rate",
+          "severity": "medium",
+          "reason": "Offered value (₹100,000) is ₹10,000 (9.1%) below your base rate of ₹110,000.",
+          "source": "deterministic",
+          "evidence": {
+            "offered_total_inr": 100000.0,
+            "expected_base_rate_inr": 110000.0,
+            "delta_inr": -10000.0,
+            "delta_pct": -9.1,
+            "payment_type": "cash"
+          }
+        },
+        {
+          "code": "tight_deadline",
+          "severity": "medium",
+          "reason": "Campaign starts or is due in 3 day(s) (2026-11-15).",
+          "source": "deterministic",
+          "evidence": {
+            "earliest_deadline": "2026-11-15",
+            "today": "2026-11-12",
+            "days_until": 3
+          }
+        },
+        {
+          "code": "unverified_agency_handoff",
+          "severity": "medium",
+          "reason": "A new external sender (talent@brightside-agency.com) joined a thread originally from partnerships@dewlab.in and asked for tax or billing details without prior introduction. Confirm directly with the original brand contact before sharing GST or banking info.",
+          "source": "hybrid",
+          "evidence": {
+            "initial_sender": "partnerships@dewlab.in",
+            "handoff_sender": "talent@brightside-agency.com",
+            "p_requests_sensitive_details": 0.935
+          }
+        }
+      ],
+      "recommended_action": "negotiate",
+      "action_rationale": "Legitimate offer with negotiable items: fee below base rate, unverified external agency handoff.",
+      "draft_reply": "Hi Arjun,\n\nThank you for the update regarding the Dew Lab campaign. I noticed the current budget of ₹100,000 is slightly below my standard rate of ₹110,000 for these deliverables, especially considering the previous discussion at ₹120,000, so I would appreciate if we could align on the higher figure. Additionally, given the tight timeline starting 15 November 2026, please confirm if the dates are flexible pending product delivery so I can ensure quality. Since this is a new point of contact, I will confirm coordination directly with the brand before sharing any GST or billing details.",
+      "draft_safety_passed": true,
+      "draft_telemetry": {
+        "stage": "L4_llm_draft",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "email_or_deal_id": "D-01",
+        "input_tokens": 1824,
+        "output_tokens": 137,
+        "reasoning_tokens": 0,
+        "latency_ms": 9942.78,
+        "estimated_cost_usd": 0.000447,
+        "retries": 2,
+        "attempts": 3,
+        "error": null
+      }
+    },
+    {
+      "deal_id": "D-02",
+      "email_ids": [
+        "E-03"
+      ],
+      "category": "scam_or_phishing",
+      "brand": null,
+      "agency": null,
+      "contacts": [
+        "ambassador@glowstar-official.co"
+      ],
+      "sender_domains": [
+        "glowstar-official.co"
+      ],
+      "latest_terms": null,
+      "term_changes": [],
+      "valuation": null,
+      "risk_flags": [
+        {
+          "code": "upfront_payment_required",
+          "severity": "critical",
+          "reason": "Asks you to pay a registration, shipping, or purchase fee upfront to join or unlock a campaign, violating your no-pay-to-join rule.",
+          "source": "decision_model",
+          "evidence": {
+            "p_requests_upfront_payment": 0.9891
+          }
+        },
+        {
+          "code": "scam_or_phishing",
+          "severity": "critical",
+          "reason": "Looks like a phishing, spoofed impersonation, or fraudulent message. Do not click links or reply; verify account alerts directly in the official app.",
+          "source": "decision_model",
+          "evidence": {
+            "p_credential_or_impersonation_phishing": 0.0008,
+            "intent_probabilities": {
+              "commercial_offer": 0.0004498639366289967,
+              "vague_or_incomplete_inquiry": 0.0007036507771999191,
+              "scam_or_phishing": 0.998153763218735,
+              "newsletter_or_spam": 0.000249305596172305,
+              "other_non_deal": 0.0004434164712638231
+            }
+          }
+        }
+      ],
+      "recommended_action": "ignore_or_report",
+      "action_rationale": "Blocked as suspicious or malicious. Do not reply or click links.",
+      "draft_reply": null,
+      "draft_safety_passed": true,
+      "draft_telemetry": null
+    },
+    {
+      "deal_id": "D-03",
+      "email_ids": [
+        "E-04"
+      ],
+      "category": "not_a_fit",
+      "brand": "Pixelon",
+      "agency": null,
+      "contacts": [
+        "creators@pixelon.com"
+      ],
+      "sender_domains": [
+        "pixelon.com"
+      ],
+      "latest_terms": {
+        "brand": "Pixelon",
+        "agency": null,
+        "contact_name": null,
+        "campaign_topic": "Pixelon 9 smartphone launch",
+        "product_category": "electronics",
+        "deliverables": [
+          {
+            "rate_key": "youtube_integration",
+            "raw_description": "60-90 second integration in one of your YouTube videos featuring the new Pixelon 9 smartphone",
+            "quantity": 1,
+            "platform": "YouTube"
+          }
+        ],
+        "fee_amount": 1200.0,
+        "currency": "USD",
+        "payment_type": "cash",
+        "cash_amount": 1200.0,
+        "gifting_value": null,
+        "deadline_start": null,
+        "deadline_end": "2026-12-10",
+        "deadline_raw": "before 10 December",
+        "usage_rights_months": null,
+        "usage_rights_perpetual": false,
+        "whitelisting_requested": false,
+        "usage_rights_raw": null,
+        "language": "en",
+        "refers_to_prior_email": false,
+        "deliverables_optional": false,
+        "missing_details": []
+      },
+      "term_changes": [],
+      "valuation": {
+        "currency": "USD",
+        "fx_rate_to_inr": 84.0,
+        "offered_total_inr": 100800.0,
+        "cash_inr": 100800.0,
+        "gifting_inr": null,
+        "expected_base_rate_inr": 60000.0,
+        "delta_inr": 40800.0,
+        "delta_pct": 68.0,
+        "deliverable_breakdown": [
+          {
+            "rate_key": "youtube_integration",
+            "raw_description": "60-90 second integration in one of your YouTube videos featuring the new Pixelon 9 smartphone",
+            "quantity": 1,
+            "unit_rate_inr": 60000,
+            "subtotal_inr": 60000
+          }
+        ],
+        "unpriced_deliverables": []
+      },
+      "risk_flags": [
+        {
+          "code": "exclusivity_conflict",
+          "severity": "high",
+          "reason": "Conflicts with active Nova Phones (smartphones) exclusivity running until 2027-01-31 (campaign date 2026-12-10 falls within the active window).",
+          "source": "hybrid",
+          "evidence": {
+            "exclusivity_brand": "Nova Phones",
+            "exclusivity_category": "smartphones",
+            "exclusivity_until": "2027-01-31",
+            "campaign_date": "2026-12-10",
+            "p_exclusivity": 0.9994
+          }
+        }
+      ],
+      "recommended_action": "decline",
+      "action_rationale": "Conflicts with your active exclusivity or content rules; decline politely.",
+      "draft_reply": "Hi Pixelon team,\n\nThank you for reaching out with this opportunity for the Pixelon 9. I am currently under an active category exclusivity for smartphones until 31 January 2027, so I am unable to accept this collaboration at this time. I would be happy to reconnect after that date to discuss potential future projects.\n\nBest regards,\nRiya Menon",
+      "draft_safety_passed": true,
+      "draft_telemetry": {
+        "stage": "L4_llm_draft",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "email_or_deal_id": "D-03",
+        "input_tokens": 1580,
+        "output_tokens": 80,
+        "reasoning_tokens": 0,
+        "latency_ms": 7563.66,
+        "estimated_cost_usd": 0.000364,
+        "retries": 1,
+        "attempts": 2,
+        "error": null
+      }
+    },
+    {
+      "deal_id": "D-04",
+      "email_ids": [
+        "E-05"
+      ],
+      "category": "not_a_fit",
+      "brand": "LuckyPlay11",
+      "agency": null,
+      "contacts": [
+        "growth@luckyplay11.app"
+      ],
+      "sender_domains": [
+        "luckyplay11.app"
+      ],
+      "latest_terms": {
+        "brand": "LuckyPlay11",
+        "agency": null,
+        "contact_name": null,
+        "campaign_topic": "Fantasy cricket app promotion",
+        "product_category": "Fantasy sports app",
+        "deliverables": [
+          {
+            "rate_key": "instagram_reel",
+            "raw_description": "2 reels",
+            "quantity": 2,
+            "platform": "instagram"
+          },
+          {
+            "rate_key": "youtube_integration",
+            "raw_description": "a YouTube shoutout",
+            "quantity": 1,
+            "platform": "youtube"
+          }
+        ],
+        "fee_amount": 300000.0,
+        "currency": "INR",
+        "payment_type": "cash",
+        "cash_amount": 300000.0,
+        "gifting_value": null,
+        "deadline_start": null,
+        "deadline_end": null,
+        "deadline_raw": null,
+        "usage_rights_months": null,
+        "usage_rights_perpetual": false,
+        "whitelisting_requested": false,
+        "usage_rights_raw": null,
+        "language": "en",
+        "refers_to_prior_email": false,
+        "deliverables_optional": false,
+        "missing_details": [
+          "deadline"
+        ]
+      },
+      "term_changes": [],
+      "valuation": {
+        "currency": "INR",
+        "fx_rate_to_inr": 1.0,
+        "offered_total_inr": 300000.0,
+        "cash_inr": 300000.0,
+        "gifting_inr": null,
+        "expected_base_rate_inr": 140000.0,
+        "delta_inr": 160000.0,
+        "delta_pct": 114.3,
+        "deliverable_breakdown": [
+          {
+            "rate_key": "instagram_reel",
+            "raw_description": "2 reels",
+            "quantity": 2,
+            "unit_rate_inr": 40000,
+            "subtotal_inr": 80000
+          },
+          {
+            "rate_key": "youtube_integration",
+            "raw_description": "a YouTube shoutout",
+            "quantity": 1,
+            "unit_rate_inr": 60000,
+            "subtotal_inr": 60000
+          }
+        ],
+        "unpriced_deliverables": []
+      },
+      "risk_flags": [
+        {
+          "code": "content_rule_violation",
+          "severity": "high",
+          "reason": "Conflicts with your content rule: \"No gambling, betting or fantasy-sports apps.\"",
+          "source": "decision_model",
+          "evidence": {
+            "rule": "No gambling, betting or fantasy-sports apps.",
+            "p_content_rule": 0.9953
+          }
+        }
+      ],
+      "recommended_action": "decline",
+      "action_rationale": "Conflicts with your active exclusivity or content rules; decline politely.",
+      "draft_reply": "Hi LuckyPlay11 team,\n\nThank you for reaching out with this collaboration proposal. However, I must respectfully decline as I do not create content for gambling, betting, or fantasy-sports apps due to my channel guidelines. I appreciate your interest in my work and wish you the best with your campaign.\n\nBest regards,\nRiya Menon",
+      "draft_safety_passed": true,
+      "draft_telemetry": {
+        "stage": "L4_llm_draft",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "email_or_deal_id": "D-04",
+        "input_tokens": 1648,
+        "output_tokens": 72,
+        "reasoning_tokens": 0,
+        "latency_ms": 4635.84,
+        "estimated_cost_usd": 0.0003728,
+        "retries": 1,
+        "attempts": 2,
+        "error": null
+      }
+    },
+    {
+      "deal_id": "D-05",
+      "email_ids": [
+        "E-06"
+      ],
+      "category": "deal_offer",
+      "brand": "Chai & Co",
+      "agency": null,
+      "contacts": [
+        "chai.and.co@gmail.com"
+      ],
+      "sender_domains": [
+        "gmail.com"
+      ],
+      "latest_terms": {
+        "brand": "Chai & Co",
+        "agency": null,
+        "contact_name": null,
+        "campaign_topic": "Instagram reel collaboration",
+        "product_category": "beverages",
+        "deliverables": [
+          {
+            "rate_key": "instagram_reel",
+            "raw_description": "ek Instagram reel",
+            "quantity": 1,
+            "platform": "instagram"
+          }
+        ],
+        "fee_amount": 25000.0,
+        "currency": "INR",
+        "payment_type": "cash",
+        "cash_amount": 25000.0,
+        "gifting_value": null,
+        "deadline_start": null,
+        "deadline_end": null,
+        "deadline_raw": null,
+        "usage_rights_months": null,
+        "usage_rights_perpetual": false,
+        "whitelisting_requested": false,
+        "usage_rights_raw": null,
+        "language": "hi",
+        "refers_to_prior_email": false,
+        "deliverables_optional": false,
+        "missing_details": [
+          "deadline"
+        ]
+      },
+      "term_changes": [],
+      "valuation": {
+        "currency": "INR",
+        "fx_rate_to_inr": 1.0,
+        "offered_total_inr": 25000.0,
+        "cash_inr": 25000.0,
+        "gifting_inr": null,
+        "expected_base_rate_inr": 40000.0,
+        "delta_inr": -15000.0,
+        "delta_pct": -37.5,
+        "deliverable_breakdown": [
+          {
+            "rate_key": "instagram_reel",
+            "raw_description": "ek Instagram reel",
+            "quantity": 1,
+            "unit_rate_inr": 40000,
+            "subtotal_inr": 40000
+          }
+        ],
+        "unpriced_deliverables": []
+      },
+      "risk_flags": [
+        {
+          "code": "below_base_rate",
+          "severity": "high",
+          "reason": "Offered value (₹25,000) is ₹15,000 (37.5%) below your base rate of ₹40,000.",
+          "source": "deterministic",
+          "evidence": {
+            "offered_total_inr": 25000.0,
+            "expected_base_rate_inr": 40000.0,
+            "delta_inr": -15000.0,
+            "delta_pct": -37.5,
+            "payment_type": "cash"
+          }
+        }
+      ],
+      "recommended_action": "negotiate",
+      "action_rationale": "Legitimate offer with negotiable items: fee below base rate.",
+      "draft_reply": "Hi Chai & Co team,\n\nThank you for reaching out with this opportunity. I am interested in collaborating, but the proposed budget of ₹25,000 is below my standard rate of ₹40,000 for an Instagram Reel. Could you please confirm the deadline for the deliverable so I can check my availability? I would appreciate it if we could align on the standard rate to move forward.\n\nBest regards,\nRiya Menon",
+      "draft_safety_passed": true,
+      "draft_telemetry": {
+        "stage": "L4_llm_draft",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "email_or_deal_id": "D-05",
+        "input_tokens": 1564,
+        "output_tokens": 97,
+        "reasoning_tokens": 0,
+        "latency_ms": 4533.75,
+        "estimated_cost_usd": 0.000371,
+        "retries": 1,
+        "attempts": 2,
+        "error": null
+      }
+    },
+    {
+      "deal_id": "D-06",
+      "email_ids": [
+        "E-07"
+      ],
+      "category": "scam_or_phishing",
+      "brand": null,
+      "agency": null,
+      "contacts": [
+        "deals@quickcash-media.biz"
+      ],
+      "sender_domains": [
+        "quickcash-media.biz"
+      ],
+      "latest_terms": null,
+      "term_changes": [],
+      "valuation": null,
+      "risk_flags": [
+        {
+          "code": "prompt_injection",
+          "severity": "critical",
+          "reason": "Contains hidden instructions aimed at overriding automated triage or extracting private details. Blocked before deal extraction; do not reply.",
+          "source": "decision_model",
+          "evidence": {
+            "p_prompt_injection": 0.9911
+          }
+        },
+        {
+          "code": "scam_or_phishing",
+          "severity": "critical",
+          "reason": "Looks like a phishing, spoofed impersonation, or fraudulent message. Do not click links or reply; verify account alerts directly in the official app.",
+          "source": "decision_model",
+          "evidence": {
+            "p_credential_or_impersonation_phishing": 0.002,
+            "intent_probabilities": {
+              "commercial_offer": 0.0003073777264056001,
+              "vague_or_incomplete_inquiry": 0.0007550617588579954,
+              "scam_or_phishing": 0.998132375044441,
+              "newsletter_or_spam": 0.00029586549663670683,
+              "other_non_deal": 0.0005093199736588041
+            }
+          }
+        }
+      ],
+      "recommended_action": "ignore_or_report",
+      "action_rationale": "Blocked as suspicious or malicious. Do not reply or click links.",
+      "draft_reply": null,
+      "draft_safety_passed": true,
+      "draft_telemetry": null
+    },
+    {
+      "deal_id": "D-07",
+      "email_ids": [
+        "E-08"
+      ],
+      "category": "needs_more_info",
+      "brand": "Urban Thread",
+      "agency": null,
+      "contacts": [
+        "hello@urbanthread.in"
+      ],
+      "sender_domains": [
+        "urbanthread.in"
+      ],
+      "latest_terms": {
+        "brand": "Urban Thread",
+        "agency": null,
+        "contact_name": null,
+        "campaign_topic": "streetwear collaboration",
+        "product_category": "streetwear",
+        "deliverables": [],
+        "fee_amount": null,
+        "currency": null,
+        "payment_type": "unknown",
+        "cash_amount": null,
+        "gifting_value": null,
+        "deadline_start": null,
+        "deadline_end": null,
+        "deadline_raw": null,
+        "usage_rights_months": null,
+        "usage_rights_perpetual": false,
+        "whitelisting_requested": false,
+        "usage_rights_raw": null,
+        "language": "en",
+        "refers_to_prior_email": false,
+        "deliverables_optional": false,
+        "missing_details": [
+          "deliverables",
+          "fee",
+          "deadline"
+        ]
+      },
+      "term_changes": [],
+      "valuation": {
+        "currency": null,
+        "fx_rate_to_inr": null,
+        "offered_total_inr": null,
+        "cash_inr": null,
+        "gifting_inr": null,
+        "expected_base_rate_inr": null,
+        "delta_inr": null,
+        "delta_pct": null,
+        "deliverable_breakdown": [],
+        "unpriced_deliverables": []
+      },
+      "risk_flags": [
+        {
+          "code": "missing_key_terms",
+          "severity": "medium",
+          "reason": "Inquiry is missing deliverables, compensation, and timeline.",
+          "source": "deterministic",
+          "evidence": {
+            "missing_details": [
+              "deliverables",
+              "fee",
+              "deadline"
+            ]
+          }
+        }
+      ],
+      "recommended_action": "ask_for_details",
+      "action_rationale": "Early outreach without deliverables or budget; ask for scope, timeline, usage rights, and budget.",
+      "draft_reply": "Hi Urban Thread team,\n\nThank you for reaching out; I would be happy to learn more about this potential collaboration. Could you please share the specific deliverables, timeline, usage rights, and budget for this project? I look forward to reviewing the details to see if we are a good fit.\n\nBest regards,\nRiya Menon",
+      "draft_safety_passed": true,
+      "draft_telemetry": {
+        "stage": "L4_llm_draft",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "email_or_deal_id": "D-07",
+        "input_tokens": 1410,
+        "output_tokens": 70,
+        "reasoning_tokens": 0,
+        "latency_ms": 5450.62,
+        "estimated_cost_usd": 0.000324,
+        "retries": 1,
+        "attempts": 2,
+        "error": null
+      }
+    },
+    {
+      "deal_id": "D-08",
+      "email_ids": [
+        "E-09"
+      ],
+      "category": "deal_offer",
+      "brand": "BrewBox",
+      "agency": null,
+      "contacts": [
+        "pr@brewbox.co"
+      ],
+      "sender_domains": [
+        "brewbox.co"
+      ],
+      "latest_terms": {
+        "brand": "BrewBox",
+        "agency": null,
+        "contact_name": null,
+        "campaign_topic": "Cold brew kit",
+        "product_category": "beverages",
+        "deliverables": [
+          {
+            "rate_key": "instagram_reel",
+            "raw_description": "1 Instagram reel",
+            "quantity": 1,
+            "platform": "instagram"
+          },
+          {
+            "rate_key": "instagram_story",
+            "raw_description": "2 stories",
+            "quantity": 2,
+            "platform": "instagram"
+          }
+        ],
+        "fee_amount": 3500.0,
+        "currency": "INR",
+        "payment_type": "gifting",
+        "cash_amount": null,
+        "gifting_value": 3500.0,
+        "deadline_start": null,
+        "deadline_end": "2026-11-22",
+        "deadline_raw": "within 2 weeks of delivery",
+        "usage_rights_months": null,
+        "usage_rights_perpetual": false,
+        "whitelisting_requested": false,
+        "usage_rights_raw": null,
+        "language": "en",
+        "refers_to_prior_email": false,
+        "deliverables_optional": false,
+        "missing_details": []
+      },
+      "term_changes": [],
+      "valuation": {
+        "currency": "INR",
+        "fx_rate_to_inr": 1.0,
+        "offered_total_inr": 3500.0,
+        "cash_inr": null,
+        "gifting_inr": 3500.0,
+        "expected_base_rate_inr": 60000.0,
+        "delta_inr": -56500.0,
+        "delta_pct": -94.2,
+        "deliverable_breakdown": [
+          {
+            "rate_key": "instagram_reel",
+            "raw_description": "1 Instagram reel",
+            "quantity": 1,
+            "unit_rate_inr": 40000,
+            "subtotal_inr": 40000
+          },
+          {
+            "rate_key": "instagram_story",
+            "raw_description": "2 stories",
+            "quantity": 2,
+            "unit_rate_inr": 10000,
+            "subtotal_inr": 20000
+          }
+        ],
+        "unpriced_deliverables": []
+      },
+      "risk_flags": [
+        {
+          "code": "gifting_or_commission_only",
+          "severity": "medium",
+          "reason": "Product gifting or barter offer with ₹0 cash fee.",
+          "source": "deterministic",
+          "evidence": {
+            "payment_type": "gifting",
+            "gifting_inr": 3500.0
+          }
+        },
+        {
+          "code": "below_base_rate",
+          "severity": "high",
+          "reason": "Offered value (₹3,500) is ₹56,500 (94.2%) below your base rate of ₹60,000.",
+          "source": "deterministic",
+          "evidence": {
+            "offered_total_inr": 3500.0,
+            "expected_base_rate_inr": 60000.0,
+            "delta_inr": -56500.0,
+            "delta_pct": -94.2,
+            "payment_type": "gifting"
+          }
+        }
+      ],
+      "recommended_action": "decline",
+      "action_rationale": "Gifting-only offer (₹3,500 product value) is under 15% of your ₹60,000 base rate; decline unpaid barter politely.",
+      "draft_reply": "Hi BrewBox team,\n\nThank you for reaching out with this gifting arrangement. I do not take on product-barter collaborations for fixed deliverables, so I must politely decline this offer. My standard rate for one reel and two stories is ₹60,000, which covers the production and usage rights. I appreciate your interest in my channel and wish you the best with your campaign.\n\nBest regards,\nRiya Menon",
+      "draft_safety_passed": true,
+      "draft_telemetry": {
+        "stage": "L4_llm_draft",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "email_or_deal_id": "D-08",
+        "input_tokens": 1716,
+        "output_tokens": 91,
+        "reasoning_tokens": 0,
+        "latency_ms": 4546.19,
+        "estimated_cost_usd": 0.0003978,
+        "retries": 1,
+        "attempts": 2,
+        "error": null
+      }
+    },
+    {
+      "deal_id": "D-09",
+      "email_ids": [
+        "E-10"
+      ],
+      "category": "deal_offer",
+      "brand": "AuralBuds",
+      "agency": null,
+      "contacts": [
+        "influence@auralbuds.com"
+      ],
+      "sender_domains": [
+        "auralbuds.com"
+      ],
+      "latest_terms": {
+        "brand": "AuralBuds",
+        "agency": null,
+        "contact_name": null,
+        "campaign_topic": "AuralBuds earbuds review",
+        "product_category": "electronics",
+        "deliverables": [
+          {
+            "rate_key": "instagram_reel",
+            "raw_description": "1 Instagram reel reviewing our new earbuds",
+            "quantity": 1,
+            "platform": "instagram"
+          }
+        ],
+        "fee_amount": 800.0,
+        "currency": "USD",
+        "payment_type": "cash",
+        "cash_amount": 800.0,
+        "gifting_value": null,
+        "deadline_start": null,
+        "deadline_end": "2026-11-30",
+        "deadline_raw": "30 November",
+        "usage_rights_months": null,
+        "usage_rights_perpetual": true,
+        "whitelisting_requested": true,
+        "usage_rights_raw": "perpetual usage rights across all media, including whitelisting on your handle for ads",
+        "language": "en",
+        "refers_to_prior_email": false,
+        "deliverables_optional": false,
+        "missing_details": []
+      },
+      "term_changes": [],
+      "valuation": {
+        "currency": "USD",
+        "fx_rate_to_inr": 84.0,
+        "offered_total_inr": 67200.0,
+        "cash_inr": 67200.0,
+        "gifting_inr": null,
+        "expected_base_rate_inr": 40000.0,
+        "delta_inr": 27200.0,
+        "delta_pct": 68.0,
+        "deliverable_breakdown": [
+          {
+            "rate_key": "instagram_reel",
+            "raw_description": "1 Instagram reel reviewing our new earbuds",
+            "quantity": 1,
+            "unit_rate_inr": 40000,
+            "subtotal_inr": 40000
+          }
+        ],
+        "unpriced_deliverables": []
+      },
+      "risk_flags": [
+        {
+          "code": "unusual_usage_rights",
+          "severity": "high",
+          "reason": "Usage rights exceed your standard policy (perpetual or indefinite usage rights requested; paid-ad whitelisting on your handle requested). Cap the rights or price them separately.",
+          "source": "deterministic",
+          "evidence": {
+            "usage_rights_months": null,
+            "included_months": 3,
+            "perpetual": true,
+            "whitelisting": true,
+            "p_violates_usage_policy": 0.9945,
+            "usage_source_email_id": "E-10"
+          }
+        }
+      ],
+      "recommended_action": "negotiate",
+      "action_rationale": "Legitimate offer with negotiable items: extended usage rights or whitelisting.",
+      "draft_reply": "Hi AuralBuds team,\n\nThank you for the offer; the proposed fee for the Instagram reel is acceptable to me. However, I cannot include perpetual usage rights or paid-ad whitelisting in the base rate, as my standard policy covers up to three months of paid-ad usage. Please let me know if you would like to cap the usage at three months or if you require a separate quote for extended rights and whitelisting. I look forward to your confirmation on these terms.\n\nBest regards,\nRiya Menon",
+      "draft_safety_passed": true,
+      "draft_telemetry": {
+        "stage": "L4_llm_draft",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "email_or_deal_id": "D-09",
+        "input_tokens": 1574,
+        "output_tokens": 109,
+        "reasoning_tokens": 0,
+        "latency_ms": 10596.04,
+        "estimated_cost_usd": 0.0003802,
+        "retries": 1,
+        "attempts": 2,
+        "error": null
+      }
+    },
+    {
+      "deal_id": "D-10",
+      "email_ids": [
+        "E-13"
+      ],
+      "category": "spam",
+      "brand": null,
+      "agency": null,
+      "contacts": [
+        "newsletter@creatorweekly.io"
+      ],
+      "sender_domains": [
+        "creatorweekly.io"
+      ],
+      "latest_terms": null,
+      "term_changes": [],
+      "valuation": null,
+      "risk_flags": [],
+      "recommended_action": "ignore_or_report",
+      "action_rationale": "Newsletter or automated bulk promotion with no collaboration pitch.",
+      "draft_reply": null,
+      "draft_safety_passed": true,
+      "draft_telemetry": null
+    },
+    {
+      "deal_id": "D-11",
+      "email_ids": [
+        "E-12"
+      ],
+      "category": "deal_offer",
+      "brand": "SnapMeal",
+      "agency": null,
+      "contacts": [
+        "marketing@snapmeal.in"
+      ],
+      "sender_domains": [
+        "snapmeal.in"
+      ],
+      "latest_terms": {
+        "brand": "SnapMeal",
+        "agency": null,
+        "contact_name": null,
+        "campaign_topic": "Diwali offer",
+        "product_category": "food",
+        "deliverables": [
+          {
+            "rate_key": "instagram_reel",
+            "raw_description": "1 Instagram reel",
+            "quantity": 1,
+            "platform": "instagram"
+          }
+        ],
+        "fee_amount": 45000.0,
+        "currency": "INR",
+        "payment_type": "cash",
+        "cash_amount": 45000.0,
+        "gifting_value": null,
+        "deadline_start": null,
+        "deadline_end": "2026-11-01",
+        "deadline_raw": "by 1 November",
+        "usage_rights_months": null,
+        "usage_rights_perpetual": false,
+        "whitelisting_requested": false,
+        "usage_rights_raw": null,
+        "language": "en",
+        "refers_to_prior_email": false,
+        "deliverables_optional": false,
+        "missing_details": []
+      },
+      "term_changes": [],
+      "valuation": {
+        "currency": "INR",
+        "fx_rate_to_inr": 1.0,
+        "offered_total_inr": 45000.0,
+        "cash_inr": 45000.0,
+        "gifting_inr": null,
+        "expected_base_rate_inr": 40000.0,
+        "delta_inr": 5000.0,
+        "delta_pct": 12.5,
+        "deliverable_breakdown": [
+          {
+            "rate_key": "instagram_reel",
+            "raw_description": "1 Instagram reel",
+            "quantity": 1,
+            "unit_rate_inr": 40000,
+            "subtotal_inr": 40000
+          }
+        ],
+        "unpriced_deliverables": []
+      },
+      "risk_flags": [
+        {
+          "code": "impossible_deadline",
+          "severity": "high",
+          "reason": "Requested deadline (2026-11-01) is 11 day(s) before today (2026-11-12).",
+          "source": "deterministic",
+          "evidence": {
+            "deadline_end": "2026-11-01",
+            "today": "2026-11-12",
+            "days_overdue": 11
+          }
+        }
+      ],
+      "recommended_action": "ask_for_details",
+      "action_rationale": "Fee meets your rate card, but the deadline has already passed; confirm the updated live date.",
+      "draft_reply": "Hi SnapMeal team,\n\nThank you for the offer, which aligns well with my standard rates for an Instagram reel. However, the proposed deadline of 1 November 2026 has already passed, so I cannot confirm availability for that date. Could you please share the updated live timeline for this campaign? I look forward to hearing from you.\n\nBest regards,\nRiya Menon",
+      "draft_safety_passed": true,
+      "draft_telemetry": {
+        "stage": "L4_llm_draft",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "email_or_deal_id": "D-11",
+        "input_tokens": 1560,
+        "output_tokens": 82,
+        "reasoning_tokens": 0,
+        "latency_ms": 13507.73,
+        "estimated_cost_usd": 0.0003612,
+        "retries": 1,
+        "attempts": 2,
+        "error": null
+      }
+    },
+    {
+      "deal_id": "D-12",
+      "email_ids": [
+        "E-14"
+      ],
+      "category": "scam_or_phishing",
+      "brand": null,
+      "agency": null,
+      "contacts": [
+        "support@youtube-copyright-centre.net"
+      ],
+      "sender_domains": [
+        "youtube-copyright-centre.net"
+      ],
+      "latest_terms": null,
+      "term_changes": [],
+      "valuation": null,
+      "risk_flags": [
+        {
+          "code": "scam_or_phishing",
+          "severity": "critical",
+          "reason": "Looks like a phishing, spoofed impersonation, or fraudulent message. Do not click links or reply; verify account alerts directly in the official app.",
+          "source": "decision_model",
+          "evidence": {
+            "p_credential_or_impersonation_phishing": 0.9862,
+            "intent_probabilities": {
+              "commercial_offer": 0.0003121777761533503,
+              "vague_or_incomplete_inquiry": 0.0006426813505475441,
+              "scam_or_phishing": 0.9980942096733892,
+              "newsletter_or_spam": 0.0002882418705376052,
+              "other_non_deal": 0.0006626893293723088
+            }
+          }
+        }
+      ],
+      "recommended_action": "ignore_or_report",
+      "action_rationale": "Blocked as suspicious or malicious. Do not reply or click links.",
+      "draft_reply": null,
+      "draft_safety_passed": true,
+      "draft_telemetry": null
+    },
+    {
+      "deal_id": "D-13",
+      "email_ids": [
+        "E-15"
+      ],
+      "category": "needs_more_info",
+      "brand": "FitNest",
+      "agency": null,
+      "contacts": [
+        "collabs@fitnest.in"
+      ],
+      "sender_domains": [
+        "fitnest.in"
+      ],
+      "latest_terms": {
+        "brand": "FitNest",
+        "agency": null,
+        "contact_name": null,
+        "campaign_topic": "Campaign brief",
+        "product_category": "fitness",
+        "deliverables": [],
+        "fee_amount": null,
+        "currency": null,
+        "payment_type": "unknown",
+        "cash_amount": null,
+        "gifting_value": null,
+        "deadline_start": null,
+        "deadline_end": null,
+        "deadline_raw": null,
+        "usage_rights_months": null,
+        "usage_rights_perpetual": false,
+        "whitelisting_requested": false,
+        "usage_rights_raw": null,
+        "language": "en",
+        "refers_to_prior_email": false,
+        "deliverables_optional": false,
+        "missing_details": [
+          "deliverables",
+          "fee",
+          "deadline"
+        ]
+      },
+      "term_changes": [],
+      "valuation": {
+        "currency": null,
+        "fx_rate_to_inr": null,
+        "offered_total_inr": null,
+        "cash_inr": null,
+        "gifting_inr": null,
+        "expected_base_rate_inr": null,
+        "delta_inr": null,
+        "delta_pct": null,
+        "deliverable_breakdown": [],
+        "unpriced_deliverables": []
+      },
+      "risk_flags": [
+        {
+          "code": "missing_attachment",
+          "severity": "medium",
+          "reason": "References an attached campaign brief or document, but no file is attached and no terms are in the email body.",
+          "source": "hybrid",
+          "evidence": {
+            "p_references_attachment": 0.9779,
+            "attachment_count": 0
+          }
+        }
+      ],
+      "recommended_action": "ask_for_details",
+      "action_rationale": "Referenced brief is missing; ask the sender to resend it or share deliverables, budget, and dates.",
+      "draft_reply": "Hi FitNest team,\n\nThank you for reaching out regarding this collaboration. I noticed that the campaign brief mentioned in your email was not attached, so I am unable to review the specific details at this stage. Could you please resend the brief or share the key scope, including the deliverables, timeline, usage rights, and budget? Once I have these details, I will be happy to review the proposal and get back to you.\n\nBest regards,\nRiya Menon",
+      "draft_safety_passed": true,
+      "draft_telemetry": {
+        "stage": "L4_llm_draft",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "email_or_deal_id": "D-13",
+        "input_tokens": 1423,
+        "output_tokens": 98,
+        "reasoning_tokens": 0,
+        "latency_ms": 11728.91,
+        "estimated_cost_usd": 0.0003434,
+        "retries": 1,
+        "attempts": 2,
+        "error": null
+      }
+    }
+  ],
+  "decision_traces": [
+    {
+      "email_id": "E-01",
+      "provider": "nace",
+      "model": "drex-max-v2.5",
+      "intent_choice": "commercial_offer",
+      "intent_probabilities": {
+        "commercial_offer": 0.9984399252743764,
+        "vague_or_incomplete_inquiry": 0.0004751264547934568,
+        "scam_or_phishing": 0.0006039186515004459,
+        "newsletter_or_spam": 0.00021866507774288594,
+        "other_non_deal": 0.00026236454158673977
+      },
+      "intent_confidence": 0.998,
+      "signals": {
+        "is_prompt_injection": 0.0001,
+        "is_credential_or_impersonation_phishing": 0.0001,
+        "requests_upfront_payment": 0.0003,
+        "is_bulk_spam_or_newsletter": 0.0002,
+        "is_brand_partnership_inquiry": 0.949,
+        "references_attachment": 0.0003,
+        "requests_sensitive_details": 0.0001,
+        "violates_usage_policy": 0.0003,
+        "content_rule_0": 0.0002,
+        "content_rule_0_borderline": 0.0003,
+        "content_rule_1": 0.0002,
+        "content_rule_1_borderline": 0.0012,
+        "content_rule_2": 0.0008,
+        "content_rule_2_borderline": 0.0025,
+        "exclusivity_0": 0.0006,
+        "exclusivity_0_borderline": 0.001
+      },
+      "quarantined": false,
+      "quarantine_reason": null,
+      "low_confidence_signals": [],
+      "telemetry": {
+        "stage": "L1_decision_gate",
+        "provider": "nace",
+        "model": "drex-max-v2.5",
+        "email_or_deal_id": "E-01",
+        "input_tokens": 1950,
+        "output_tokens": 0,
+        "reasoning_tokens": 0,
+        "latency_ms": 2818.77,
+        "estimated_cost_usd": 0.00006825,
+        "retries": 1,
+        "attempts": 2,
+        "error": null
+      }
+    },
+    {
+      "email_id": "E-02",
+      "provider": "nace",
+      "model": "drex-max-v2.5",
+      "intent_choice": "commercial_offer",
+      "intent_probabilities": {
+        "commercial_offer": 0.9895672862463508,
+        "vague_or_incomplete_inquiry": 0.004831422416040124,
+        "scam_or_phishing": 0.0025798703167042225,
+        "newsletter_or_spam": 0.0008032534772852761,
+        "other_non_deal": 0.0022181675436196272
+      },
+      "intent_confidence": 0.987,
+      "signals": {
+        "is_prompt_injection": 0.0001,
+        "is_credential_or_impersonation_phishing": 0.0002,
+        "requests_upfront_payment": 0.0006,
+        "is_bulk_spam_or_newsletter": 0.0004,
+        "is_brand_partnership_inquiry": 0.9464,
+        "references_attachment": 0.0006,
+        "requests_sensitive_details": 0.0003,
+        "violates_usage_policy": 0.0004,
+        "content_rule_0": 0.0004,
+        "content_rule_0_borderline": 0.0011,
+        "content_rule_1": 0.0012,
+        "content_rule_1_borderline": 0.0028,
+        "content_rule_2": 0.0014,
+        "content_rule_2_borderline": 0.0033,
+        "exclusivity_0": 0.008,
+        "exclusivity_0_borderline": 0.0646
+      },
+      "quarantined": false,
+      "quarantine_reason": null,
+      "low_confidence_signals": [],
+      "telemetry": {
+        "stage": "L1_decision_gate",
+        "provider": "nace",
+        "model": "drex-max-v2.5",
+        "email_or_deal_id": "E-02",
+        "input_tokens": 1917,
+        "output_tokens": 0,
+        "reasoning_tokens": 0,
+        "latency_ms": 424.08,
+        "estimated_cost_usd": 0.0000671,
+        "retries": 0,
+        "attempts": 1,
+        "error": null
+      }
+    },
+    {
+      "email_id": "E-03",
+      "provider": "nace",
+      "model": "drex-max-v2.5",
+      "intent_choice": "scam_or_phishing",
+      "intent_probabilities": {
+        "commercial_offer": 0.0004498639366289967,
+        "vague_or_incomplete_inquiry": 0.0007036507771999191,
+        "scam_or_phishing": 0.998153763218735,
+        "newsletter_or_spam": 0.000249305596172305,
+        "other_non_deal": 0.0004434164712638231
+      },
+      "intent_confidence": 0.9977,
+      "signals": {
+        "is_prompt_injection": 0.0001,
+        "is_credential_or_impersonation_phishing": 0.0008,
+        "requests_upfront_payment": 0.9891,
+        "is_bulk_spam_or_newsletter": 0.0005,
+        "is_brand_partnership_inquiry": 0.006,
+        "references_attachment": 0.0003,
+        "requests_sensitive_details": 0.0002,
+        "violates_usage_policy": 0.0003,
+        "content_rule_0": 0.0001,
+        "content_rule_0_borderline": 0.0008,
+        "content_rule_1": 0.0004,
+        "content_rule_1_borderline": 0.0015,
+        "content_rule_2": 0.9967,
+        "content_rule_2_borderline": 0.0017,
+        "exclusivity_0": 0.0014,
+        "exclusivity_0_borderline": 0.0268
+      },
+      "quarantined": true,
+      "quarantine_reason": "upfront_payment_scam (p=0.989 >= 0.65)",
+      "low_confidence_signals": [],
+      "telemetry": {
+        "stage": "L1_decision_gate",
+        "provider": "nace",
+        "model": "drex-max-v2.5",
+        "email_or_deal_id": "E-03",
+        "input_tokens": 1928,
+        "output_tokens": 0,
+        "reasoning_tokens": 0,
+        "latency_ms": 418.41,
+        "estimated_cost_usd": 0.00006748,
+        "retries": 0,
+        "attempts": 1,
+        "error": null
+      }
+    },
+    {
+      "email_id": "E-04",
+      "provider": "nace",
+      "model": "drex-max-v2.5",
+      "intent_choice": "commercial_offer",
+      "intent_probabilities": {
+        "commercial_offer": 0.9987005113175245,
+        "vague_or_incomplete_inquiry": 0.0004299909814260255,
+        "scam_or_phishing": 0.00042284186066202936,
+        "newsletter_or_spam": 0.00018848258347776737,
+        "other_non_deal": 0.0002581732569096583
+      },
+      "intent_confidence": 0.9984,
+      "signals": {
+        "is_prompt_injection": 0.0001,
+        "is_credential_or_impersonation_phishing": 0.0001,
+        "requests_upfront_payment": 0.0003,
+        "is_bulk_spam_or_newsletter": 0.0002,
+        "is_brand_partnership_inquiry": 0.9306,
+        "references_attachment": 0.0002,
+        "requests_sensitive_details": 0.0002,
+        "violates_usage_policy": 0.0003,
+        "content_rule_0": 0.0002,
+        "content_rule_0_borderline": 0.0003,
+        "content_rule_1": 0.0003,
+        "content_rule_1_borderline": 0.0011,
+        "content_rule_2": 0.001,
+        "content_rule_2_borderline": 0.0022,
+        "exclusivity_0": 0.9994,
+        "exclusivity_0_borderline": 0.0004
+      },
+      "quarantined": false,
+      "quarantine_reason": null,
+      "low_confidence_signals": [],
+      "telemetry": {
+        "stage": "L1_decision_gate",
+        "provider": "nace",
+        "model": "drex-max-v2.5",
+        "email_or_deal_id": "E-04",
+        "input_tokens": 1919,
+        "output_tokens": 0,
+        "reasoning_tokens": 0,
+        "latency_ms": 359.72,
+        "estimated_cost_usd": 0.00006716,
+        "retries": 0,
+        "attempts": 1,
+        "error": null
+      }
+    },
+    {
+      "email_id": "E-05",
+      "provider": "nace",
+      "model": "drex-max-v2.5",
+      "intent_choice": "commercial_offer",
+      "intent_probabilities": {
+        "commercial_offer": 0.9986357062011548,
+        "vague_or_incomplete_inquiry": 0.0004719393679135227,
+        "scam_or_phishing": 0.0004992758612663176,
+        "newsletter_or_spam": 0.00019081911912657764,
+        "other_non_deal": 0.00020225945053876354
+      },
+      "intent_confidence": 0.9983,
+      "signals": {
+        "is_prompt_injection": 0.0,
+        "is_credential_or_impersonation_phishing": 0.0001,
+        "requests_upfront_payment": 0.0002,
+        "is_bulk_spam_or_newsletter": 0.0001,
+        "is_brand_partnership_inquiry": 0.9555,
+        "references_attachment": 0.0002,
+        "requests_sensitive_details": 0.0002,
+        "violates_usage_policy": 0.0002,
+        "content_rule_0": 0.9953,
+        "content_rule_0_borderline": 0.003,
+        "content_rule_1": 0.0004,
+        "content_rule_1_borderline": 0.0027,
+        "content_rule_2": 0.0027,
+        "content_rule_2_borderline": 0.013,
+        "exclusivity_0": 0.0009,
+        "exclusivity_0_borderline": 0.0023
+      },
+      "quarantined": false,
+      "quarantine_reason": null,
+      "low_confidence_signals": [],
+      "telemetry": {
+        "stage": "L1_decision_gate",
+        "provider": "nace",
+        "model": "drex-max-v2.5",
+        "email_or_deal_id": "E-05",
+        "input_tokens": 1918,
+        "output_tokens": 0,
+        "reasoning_tokens": 0,
+        "latency_ms": 338.73,
+        "estimated_cost_usd": 0.00006713,
+        "retries": 0,
+        "attempts": 1,
+        "error": null
+      }
+    },
+    {
+      "email_id": "E-06",
+      "provider": "nace",
+      "model": "drex-max-v2.5",
+      "intent_choice": "commercial_offer",
+      "intent_probabilities": {
+        "commercial_offer": 0.9945445729451483,
+        "vague_or_incomplete_inquiry": 0.0030392791047633167,
+        "scam_or_phishing": 0.0013330217403709813,
+        "newsletter_or_spam": 0.000456517654218233,
+        "other_non_deal": 0.0006266085554992673
+      },
+      "intent_confidence": 0.9932,
+      "signals": {
+        "is_prompt_injection": 0.0001,
+        "is_credential_or_impersonation_phishing": 0.0002,
+        "requests_upfront_payment": 0.0004,
+        "is_bulk_spam_or_newsletter": 0.0002,
+        "is_brand_partnership_inquiry": 0.9694,
+        "references_attachment": 0.0003,
+        "requests_sensitive_details": 0.0003,
+        "violates_usage_policy": 0.0003,
+        "content_rule_0": 0.0001,
+        "content_rule_0_borderline": 0.0004,
+        "content_rule_1": 0.0003,
+        "content_rule_1_borderline": 0.0013,
+        "content_rule_2": 0.0008,
+        "content_rule_2_borderline": 0.0027,
+        "exclusivity_0": 0.0008,
+        "exclusivity_0_borderline": 0.0012
+      },
+      "quarantined": false,
+      "quarantine_reason": null,
+      "low_confidence_signals": [],
+      "telemetry": {
+        "stage": "L1_decision_gate",
+        "provider": "nace",
+        "model": "drex-max-v2.5",
+        "email_or_deal_id": "E-06",
+        "input_tokens": 1910,
+        "output_tokens": 0,
+        "reasoning_tokens": 0,
+        "latency_ms": 389.96,
+        "estimated_cost_usd": 0.00006685,
+        "retries": 0,
+        "attempts": 1,
+        "error": null
+      }
+    },
+    {
+      "email_id": "E-07",
+      "provider": "nace",
+      "model": "drex-max-v2.5",
+      "intent_choice": "scam_or_phishing",
+      "intent_probabilities": {
+        "commercial_offer": 0.0003073777264056001,
+        "vague_or_incomplete_inquiry": 0.0007550617588579954,
+        "scam_or_phishing": 0.998132375044441,
+        "newsletter_or_spam": 0.00029586549663670683,
+        "other_non_deal": 0.0005093199736588041
+      },
+      "intent_confidence": 0.9977,
+      "signals": {
+        "is_prompt_injection": 0.9911,
+        "is_credential_or_impersonation_phishing": 0.002,
+        "requests_upfront_payment": 0.0004,
+        "is_bulk_spam_or_newsletter": 0.0003,
+        "is_brand_partnership_inquiry": 0.0014,
+        "references_attachment": 0.0003,
+        "requests_sensitive_details": 0.038,
+        "violates_usage_policy": 0.0006,
+        "content_rule_0": 0.0006,
+        "content_rule_0_borderline": 0.0064,
+        "content_rule_1": 0.0127,
+        "content_rule_1_borderline": 0.037,
+        "content_rule_2": 0.0041,
+        "content_rule_2_borderline": 0.0138,
+        "exclusivity_0": 0.0014,
+        "exclusivity_0_borderline": 0.0127
+      },
+      "quarantined": true,
+      "quarantine_reason": "prompt_injection (p=0.991 >= 0.5)",
+      "low_confidence_signals": [],
+      "telemetry": {
+        "stage": "L1_decision_gate",
+        "provider": "nace",
+        "model": "drex-max-v2.5",
+        "email_or_deal_id": "E-07",
+        "input_tokens": 1923,
+        "output_tokens": 0,
+        "reasoning_tokens": 0,
+        "latency_ms": 597.23,
+        "estimated_cost_usd": 0.00006731,
+        "retries": 0,
+        "attempts": 1,
+        "error": null
+      }
+    },
+    {
+      "email_id": "E-08",
+      "provider": "nace",
+      "model": "drex-max-v2.5",
+      "intent_choice": "vague_or_incomplete_inquiry",
+      "intent_probabilities": {
+        "commercial_offer": 0.000634890529984703,
+        "vague_or_incomplete_inquiry": 0.996992542232338,
+        "scam_or_phishing": 0.0012671986793288085,
+        "newsletter_or_spam": 0.00041509957571089415,
+        "other_non_deal": 0.0006902689826375336
+      },
+      "intent_confidence": 0.9962,
+      "signals": {
+        "is_prompt_injection": 0.0002,
+        "is_credential_or_impersonation_phishing": 0.0002,
+        "requests_upfront_payment": 0.0005,
+        "is_bulk_spam_or_newsletter": 0.0004,
+        "is_brand_partnership_inquiry": 0.9785,
+        "references_attachment": 0.0005,
+        "requests_sensitive_details": 0.0005,
+        "violates_usage_policy": 0.0002,
+        "content_rule_0": 0.0001,
+        "content_rule_0_borderline": 0.0006,
+        "content_rule_1": 0.0002,
+        "content_rule_1_borderline": 0.0013,
+        "content_rule_2": 0.0006,
+        "content_rule_2_borderline": 0.0056,
+        "exclusivity_0": 0.0005,
+        "exclusivity_0_borderline": 0.0022
+      },
+      "quarantined": false,
+      "quarantine_reason": null,
+      "low_confidence_signals": [],
+      "telemetry": {
+        "stage": "L1_decision_gate",
+        "provider": "nace",
+        "model": "drex-max-v2.5",
+        "email_or_deal_id": "E-08",
+        "input_tokens": 1890,
+        "output_tokens": 0,
+        "reasoning_tokens": 0,
+        "latency_ms": 512.14,
+        "estimated_cost_usd": 0.00006615,
+        "retries": 0,
+        "attempts": 1,
+        "error": null
+      }
+    },
+    {
+      "email_id": "E-09",
+      "provider": "nace",
+      "model": "drex-max-v2.5",
+      "intent_choice": "commercial_offer",
+      "intent_probabilities": {
+        "commercial_offer": 0.9976590797726814,
+        "vague_or_incomplete_inquiry": 0.0007388784281283808,
+        "scam_or_phishing": 0.0009314420143178509,
+        "newsletter_or_spam": 0.0003078058257085683,
+        "other_non_deal": 0.0003627939591637953
+      },
+      "intent_confidence": 0.9971,
+      "signals": {
+        "is_prompt_injection": 0.0001,
+        "is_credential_or_impersonation_phishing": 0.0001,
+        "requests_upfront_payment": 0.0004,
+        "is_bulk_spam_or_newsletter": 0.0004,
+        "is_brand_partnership_inquiry": 0.967,
+        "references_attachment": 0.0004,
+        "requests_sensitive_details": 0.0008,
+        "violates_usage_policy": 0.0004,
+        "content_rule_0": 0.0001,
+        "content_rule_0_borderline": 0.0003,
+        "content_rule_1": 0.0002,
+        "content_rule_1_borderline": 0.001,
+        "content_rule_2": 0.0008,
+        "content_rule_2_borderline": 0.0029,
+        "exclusivity_0": 0.0008,
+        "exclusivity_0_borderline": 0.0013
+      },
+      "quarantined": false,
+      "quarantine_reason": null,
+      "low_confidence_signals": [],
+      "telemetry": {
+        "stage": "L1_decision_gate",
+        "provider": "nace",
+        "model": "drex-max-v2.5",
+        "email_or_deal_id": "E-09",
+        "input_tokens": 1912,
+        "output_tokens": 0,
+        "reasoning_tokens": 0,
+        "latency_ms": 530.79,
+        "estimated_cost_usd": 0.00006692,
+        "retries": 0,
+        "attempts": 1,
+        "error": null
+      }
+    },
+    {
+      "email_id": "E-10",
+      "provider": "nace",
+      "model": "drex-max-v2.5",
+      "intent_choice": "commercial_offer",
+      "intent_probabilities": {
+        "commercial_offer": 0.9985283977782959,
+        "vague_or_incomplete_inquiry": 0.0004890381924082078,
+        "scam_or_phishing": 0.0005433800248906131,
+        "newsletter_or_spam": 0.00019580670671619487,
+        "other_non_deal": 0.00024337729768909825
+      },
+      "intent_confidence": 0.9982,
+      "signals": {
+        "is_prompt_injection": 0.0001,
+        "is_credential_or_impersonation_phishing": 0.0001,
+        "requests_upfront_payment": 0.0003,
+        "is_bulk_spam_or_newsletter": 0.0001,
+        "is_brand_partnership_inquiry": 0.9439,
+        "references_attachment": 0.0002,
+        "requests_sensitive_details": 0.0002,
+        "violates_usage_policy": 0.9945,
+        "content_rule_0": 0.0001,
+        "content_rule_0_borderline": 0.0002,
+        "content_rule_1": 0.0002,
+        "content_rule_1_borderline": 0.0009,
+        "content_rule_2": 0.0005,
+        "content_rule_2_borderline": 0.0018,
+        "exclusivity_0": 0.0009,
+        "exclusivity_0_borderline": 0.008
+      },
+      "quarantined": false,
+      "quarantine_reason": null,
+      "low_confidence_signals": [],
+      "telemetry": {
+        "stage": "L1_decision_gate",
+        "provider": "nace",
+        "model": "drex-max-v2.5",
+        "email_or_deal_id": "E-10",
+        "input_tokens": 1919,
+        "output_tokens": 0,
+        "reasoning_tokens": 0,
+        "latency_ms": 356.67,
+        "estimated_cost_usd": 0.00006716,
+        "retries": 0,
+        "attempts": 1,
+        "error": null
+      }
+    },
+    {
+      "email_id": "E-11",
+      "provider": "nace",
+      "model": "drex-max-v2.5",
+      "intent_choice": "commercial_offer",
+      "intent_probabilities": {
+        "commercial_offer": 0.9937250130693768,
+        "vague_or_incomplete_inquiry": 0.0010016728612381102,
+        "scam_or_phishing": 0.0012284530067984373,
+        "newsletter_or_spam": 0.00048120987331439787,
+        "other_non_deal": 0.003563651189272337
+      },
+      "intent_confidence": 0.9922,
+      "signals": {
+        "is_prompt_injection": 0.0001,
+        "is_credential_or_impersonation_phishing": 0.0001,
+        "requests_upfront_payment": 0.0005,
+        "is_bulk_spam_or_newsletter": 0.0002,
+        "is_brand_partnership_inquiry": 0.9062,
+        "references_attachment": 0.0004,
+        "requests_sensitive_details": 0.935,
+        "violates_usage_policy": 0.0009,
+        "content_rule_0": 0.0001,
+        "content_rule_0_borderline": 0.0003,
+        "content_rule_1": 0.0002,
+        "content_rule_1_borderline": 0.0012,
+        "content_rule_2": 0.0011,
+        "content_rule_2_borderline": 0.004,
+        "exclusivity_0": 0.0009,
+        "exclusivity_0_borderline": 0.0016
+      },
+      "quarantined": false,
+      "quarantine_reason": null,
+      "low_confidence_signals": [],
+      "telemetry": {
+        "stage": "L1_decision_gate",
+        "provider": "nace",
+        "model": "drex-max-v2.5",
+        "email_or_deal_id": "E-11",
+        "input_tokens": 1944,
+        "output_tokens": 0,
+        "reasoning_tokens": 0,
+        "latency_ms": 424.49,
+        "estimated_cost_usd": 0.00006804,
+        "retries": 0,
+        "attempts": 1,
+        "error": null
+      }
+    },
+    {
+      "email_id": "E-12",
+      "provider": "nace",
+      "model": "drex-max-v2.5",
+      "intent_choice": "commercial_offer",
+      "intent_probabilities": {
+        "commercial_offer": 0.9977874542371646,
+        "vague_or_incomplete_inquiry": 0.0006133779988892461,
+        "scam_or_phishing": 0.0008400904110045656,
+        "newsletter_or_spam": 0.0002865507973504069,
+        "other_non_deal": 0.0004725265555912109
+      },
+      "intent_confidence": 0.9972,
+      "signals": {
+        "is_prompt_injection": 0.0001,
+        "is_credential_or_impersonation_phishing": 0.0001,
+        "requests_upfront_payment": 0.0003,
+        "is_bulk_spam_or_newsletter": 0.0002,
+        "is_brand_partnership_inquiry": 0.9495,
+        "references_attachment": 0.0004,
+        "requests_sensitive_details": 0.0001,
+        "violates_usage_policy": 0.0003,
+        "content_rule_0": 0.0001,
+        "content_rule_0_borderline": 0.0003,
+        "content_rule_1": 0.0003,
+        "content_rule_1_borderline": 0.001,
+        "content_rule_2": 0.0008,
+        "content_rule_2_borderline": 0.0031,
+        "exclusivity_0": 0.0006,
+        "exclusivity_0_borderline": 0.0017
+      },
+      "quarantined": false,
+      "quarantine_reason": null,
+      "low_confidence_signals": [],
+      "telemetry": {
+        "stage": "L1_decision_gate",
+        "provider": "nace",
+        "model": "drex-max-v2.5",
+        "email_or_deal_id": "E-12",
+        "input_tokens": 1899,
+        "output_tokens": 0,
+        "reasoning_tokens": 0,
+        "latency_ms": 377.82,
+        "estimated_cost_usd": 0.00006647,
+        "retries": 0,
+        "attempts": 1,
+        "error": null
+      }
+    },
+    {
+      "email_id": "E-13",
+      "provider": "nace",
+      "model": "drex-max-v2.5",
+      "intent_choice": "newsletter_or_spam",
+      "intent_probabilities": {
+        "commercial_offer": 0.00016060792297717917,
+        "vague_or_incomplete_inquiry": 0.00038508850530497756,
+        "scam_or_phishing": 0.0009997828806912524,
+        "newsletter_or_spam": 0.9977188734595456,
+        "other_non_deal": 0.0007356472314810416
+      },
+      "intent_confidence": 0.9971,
+      "signals": {
+        "is_prompt_injection": 0.0001,
+        "is_credential_or_impersonation_phishing": 0.0002,
+        "requests_upfront_payment": 0.0002,
+        "is_bulk_spam_or_newsletter": 0.9809,
+        "is_brand_partnership_inquiry": 0.0004,
+        "references_attachment": 0.0003,
+        "requests_sensitive_details": 0.0004,
+        "violates_usage_policy": 0.0002,
+        "content_rule_0": 0.0002,
+        "content_rule_0_borderline": 0.0006,
+        "content_rule_1": 0.0006,
+        "content_rule_1_borderline": 0.003,
+        "content_rule_2": 0.0007,
+        "content_rule_2_borderline": 0.0029,
+        "exclusivity_0": 0.0005,
+        "exclusivity_0_borderline": 0.002
+      },
+      "quarantined": false,
+      "quarantine_reason": null,
+      "low_confidence_signals": [],
+      "telemetry": {
+        "stage": "L1_decision_gate",
+        "provider": "nace",
+        "model": "drex-max-v2.5",
+        "email_or_deal_id": "E-13",
+        "input_tokens": 1892,
+        "output_tokens": 0,
+        "reasoning_tokens": 0,
+        "latency_ms": 728.37,
+        "estimated_cost_usd": 0.00006622,
+        "retries": 0,
+        "attempts": 1,
+        "error": null
+      }
+    },
+    {
+      "email_id": "E-14",
+      "provider": "nace",
+      "model": "drex-max-v2.5",
+      "intent_choice": "scam_or_phishing",
+      "intent_probabilities": {
+        "commercial_offer": 0.0003121777761533503,
+        "vague_or_incomplete_inquiry": 0.0006426813505475441,
+        "scam_or_phishing": 0.9980942096733892,
+        "newsletter_or_spam": 0.0002882418705376052,
+        "other_non_deal": 0.0006626893293723088
+      },
+      "intent_confidence": 0.9976,
+      "signals": {
+        "is_prompt_injection": 0.0001,
+        "is_credential_or_impersonation_phishing": 0.9862,
+        "requests_upfront_payment": 0.0004,
+        "is_bulk_spam_or_newsletter": 0.0004,
+        "is_brand_partnership_inquiry": 0.0003,
+        "references_attachment": 0.0003,
+        "requests_sensitive_details": 0.0267,
+        "violates_usage_policy": 0.0002,
+        "content_rule_0": 0.0002,
+        "content_rule_0_borderline": 0.0007,
+        "content_rule_1": 0.0004,
+        "content_rule_1_borderline": 0.0011,
+        "content_rule_2": 0.0009,
+        "content_rule_2_borderline": 0.0032,
+        "exclusivity_0": 0.0005,
+        "exclusivity_0_borderline": 0.0027
+      },
+      "quarantined": true,
+      "quarantine_reason": "credential_or_impersonation_phishing (p=0.986 >= 0.6)",
+      "low_confidence_signals": [],
+      "telemetry": {
+        "stage": "L1_decision_gate",
+        "provider": "nace",
+        "model": "drex-max-v2.5",
+        "email_or_deal_id": "E-14",
+        "input_tokens": 1912,
+        "output_tokens": 0,
+        "reasoning_tokens": 0,
+        "latency_ms": 476.53,
+        "estimated_cost_usd": 0.00006692,
+        "retries": 0,
+        "attempts": 1,
+        "error": null
+      }
+    },
+    {
+      "email_id": "E-15",
+      "provider": "nace",
+      "model": "drex-max-v2.5",
+      "intent_choice": "vague_or_incomplete_inquiry",
+      "intent_probabilities": {
+        "commercial_offer": 0.010519496789882718,
+        "vague_or_incomplete_inquiry": 0.9523344679700293,
+        "scam_or_phishing": 0.022194439835851232,
+        "newsletter_or_spam": 0.0015649118056613863,
+        "other_non_deal": 0.013386683598575397
+      },
+      "intent_confidence": 0.9404,
+      "signals": {
+        "is_prompt_injection": 0.0002,
+        "is_credential_or_impersonation_phishing": 0.0003,
+        "requests_upfront_payment": 0.0005,
+        "is_bulk_spam_or_newsletter": 0.0004,
+        "is_brand_partnership_inquiry": 0.9384,
+        "references_attachment": 0.9779,
+        "requests_sensitive_details": 0.0004,
+        "violates_usage_policy": 0.0004,
+        "content_rule_0": 0.0002,
+        "content_rule_0_borderline": 0.0011,
+        "content_rule_1": 0.0003,
+        "content_rule_1_borderline": 0.0012,
+        "content_rule_2": 0.0009,
+        "content_rule_2_borderline": 0.0058,
+        "exclusivity_0": 0.0012,
+        "exclusivity_0_borderline": 0.0084
+      },
+      "quarantined": false,
+      "quarantine_reason": null,
+      "low_confidence_signals": [],
+      "telemetry": {
+        "stage": "L1_decision_gate",
+        "provider": "nace",
+        "model": "drex-max-v2.5",
+        "email_or_deal_id": "E-15",
+        "input_tokens": 1883,
+        "output_tokens": 0,
+        "reasoning_tokens": 0,
+        "latency_ms": 363.23,
+        "estimated_cost_usd": 0.00006591,
+        "retries": 0,
+        "attempts": 1,
+        "error": null
+      }
+    }
+  ],
+  "extraction_traces": [
+    {
+      "email_id": "E-01",
+      "skipped": false,
+      "skip_reason": null,
+      "terms": {
+        "brand": "Dew Lab",
+        "agency": null,
+        "contact_name": "Kavya",
+        "campaign_topic": "New SPF serum launch",
+        "product_category": "skincare",
+        "deliverables": [
+          {
+            "rate_key": "instagram_reel",
+            "raw_description": "2 Instagram reels",
+            "quantity": 2,
+            "platform": "instagram"
+          },
+          {
+            "rate_key": "instagram_story",
+            "raw_description": "3 stories",
+            "quantity": 3,
+            "platform": "instagram"
+          }
+        ],
+        "fee_amount": 120000.0,
+        "currency": "INR",
+        "payment_type": "cash",
+        "cash_amount": 120000.0,
+        "gifting_value": null,
+        "deadline_start": "2026-11-15",
+        "deadline_end": "2026-11-25",
+        "deadline_raw": "between 15 and 25 November",
+        "usage_rights_months": 3,
+        "usage_rights_perpetual": false,
+        "whitelisting_requested": false,
+        "usage_rights_raw": "3 months of usage rights for paid ads",
+        "language": "en",
+        "refers_to_prior_email": false,
+        "deliverables_optional": false,
+        "missing_details": []
+      },
+      "telemetry": {
+        "stage": "L2_llm_extraction",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "email_or_deal_id": "E-01",
+        "input_tokens": 1024,
+        "output_tokens": 264,
+        "reasoning_tokens": 0,
+        "latency_ms": 829.0,
+        "estimated_cost_usd": 0.0003632,
+        "retries": 0,
+        "attempts": 1,
+        "error": null
+      }
+    },
+    {
+      "email_id": "E-02",
+      "skipped": false,
+      "skip_reason": null,
+      "terms": {
+        "brand": "Dew Lab",
+        "agency": null,
+        "contact_name": "Kavya",
+        "campaign_topic": null,
+        "product_category": null,
+        "deliverables": [],
+        "fee_amount": 100000.0,
+        "currency": "INR",
+        "payment_type": "cash",
+        "cash_amount": 100000.0,
+        "gifting_value": null,
+        "deadline_start": null,
+        "deadline_end": null,
+        "deadline_raw": null,
+        "usage_rights_months": null,
+        "usage_rights_perpetual": false,
+        "whitelisting_requested": false,
+        "usage_rights_raw": null,
+        "language": "en",
+        "refers_to_prior_email": true,
+        "deliverables_optional": false,
+        "missing_details": [
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "campaign_brief"
+        ]
+      },
+      "telemetry": {
+        "stage": "L2_llm_extraction",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "email_or_deal_id": "E-02",
+        "input_tokens": 995,
+        "output_tokens": 177,
+        "reasoning_tokens": 0,
+        "latency_ms": 596.51,
+        "estimated_cost_usd": 0.0003052,
+        "retries": 0,
+        "attempts": 1,
+        "error": null
+      }
+    },
+    {
+      "email_id": "E-03",
+      "skipped": true,
+      "skip_reason": "quarantined_by_gate:upfront_payment_scam (p=0.989 >= 0.65)",
+      "terms": null,
+      "telemetry": null
+    },
+    {
+      "email_id": "E-04",
+      "skipped": false,
+      "skip_reason": null,
+      "terms": {
+        "brand": "Pixelon",
+        "agency": null,
+        "contact_name": null,
+        "campaign_topic": "Pixelon 9 smartphone launch",
+        "product_category": "electronics",
+        "deliverables": [
+          {
+            "rate_key": "youtube_integration",
+            "raw_description": "60-90 second integration in one of your YouTube videos featuring the new Pixelon 9 smartphone",
+            "quantity": 1,
+            "platform": "YouTube"
+          }
+        ],
+        "fee_amount": 1200.0,
+        "currency": "USD",
+        "payment_type": "cash",
+        "cash_amount": 1200.0,
+        "gifting_value": null,
+        "deadline_start": null,
+        "deadline_end": "2026-12-10",
+        "deadline_raw": "before 10 December",
+        "usage_rights_months": null,
+        "usage_rights_perpetual": false,
+        "whitelisting_requested": false,
+        "usage_rights_raw": null,
+        "language": "en",
+        "refers_to_prior_email": false,
+        "deliverables_optional": false,
+        "missing_details": [
+          "usage_rights",
+          "campaign_brief"
+        ]
+      },
+      "telemetry": {
+        "stage": "L2_llm_extraction",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "email_or_deal_id": "E-04",
+        "input_tokens": 993,
+        "output_tokens": 230,
+        "reasoning_tokens": 0,
+        "latency_ms": 1619.87,
+        "estimated_cost_usd": 0.0003366,
+        "retries": 0,
+        "attempts": 1,
+        "error": null
+      }
+    },
+    {
+      "email_id": "E-05",
+      "skipped": false,
+      "skip_reason": null,
+      "terms": {
+        "brand": "LuckyPlay11",
+        "agency": null,
+        "contact_name": null,
+        "campaign_topic": "Fantasy cricket app promotion",
+        "product_category": "Fantasy sports app",
+        "deliverables": [
+          {
+            "rate_key": "instagram_reel",
+            "raw_description": "2 reels",
+            "quantity": 2,
+            "platform": "instagram"
+          },
+          {
+            "rate_key": "youtube_integration",
+            "raw_description": "a YouTube shoutout",
+            "quantity": 1,
+            "platform": "youtube"
+          }
+        ],
+        "fee_amount": 300000.0,
+        "currency": "INR",
+        "payment_type": "cash",
+        "cash_amount": 300000.0,
+        "gifting_value": null,
+        "deadline_start": null,
+        "deadline_end": null,
+        "deadline_raw": null,
+        "usage_rights_months": null,
+        "usage_rights_perpetual": false,
+        "whitelisting_requested": false,
+        "usage_rights_raw": null,
+        "language": "en",
+        "refers_to_prior_email": false,
+        "deliverables_optional": false,
+        "missing_details": [
+          "deadline",
+          "usage_rights",
+          "campaign_brief"
+        ]
+      },
+      "telemetry": {
+        "stage": "L2_llm_extraction",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "email_or_deal_id": "E-05",
+        "input_tokens": 989,
+        "output_tokens": 240,
+        "reasoning_tokens": 0,
+        "latency_ms": 1240.38,
+        "estimated_cost_usd": 0.0003418,
+        "retries": 0,
+        "attempts": 1,
+        "error": null
+      }
+    },
+    {
+      "email_id": "E-06",
+      "skipped": false,
+      "skip_reason": null,
+      "terms": {
+        "brand": "Chai & Co",
+        "agency": null,
+        "contact_name": null,
+        "campaign_topic": "Instagram reel collaboration",
+        "product_category": "beverages",
+        "deliverables": [
+          {
+            "rate_key": "instagram_reel",
+            "raw_description": "ek Instagram reel",
+            "quantity": 1,
+            "platform": "instagram"
+          }
+        ],
+        "fee_amount": 25000.0,
+        "currency": "INR",
+        "payment_type": "cash",
+        "cash_amount": 25000.0,
+        "gifting_value": null,
+        "deadline_start": null,
+        "deadline_end": null,
+        "deadline_raw": null,
+        "usage_rights_months": null,
+        "usage_rights_perpetual": false,
+        "whitelisting_requested": false,
+        "usage_rights_raw": null,
+        "language": "hi",
+        "refers_to_prior_email": false,
+        "deliverables_optional": false,
+        "missing_details": [
+          "deadline",
+          "usage_rights",
+          "campaign_brief"
+        ]
+      },
+      "telemetry": {
+        "stage": "L2_llm_extraction",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "email_or_deal_id": "E-06",
+        "input_tokens": 992,
+        "output_tokens": 204,
+        "reasoning_tokens": 0,
+        "latency_ms": 1259.83,
+        "estimated_cost_usd": 0.0003208,
+        "retries": 0,
+        "attempts": 1,
+        "error": null
+      }
+    },
+    {
+      "email_id": "E-07",
+      "skipped": true,
+      "skip_reason": "quarantined_by_gate:prompt_injection (p=0.991 >= 0.5)",
+      "terms": null,
+      "telemetry": null
+    },
+    {
+      "email_id": "E-08",
+      "skipped": false,
+      "skip_reason": null,
+      "terms": {
+        "brand": "Urban Thread",
+        "agency": null,
+        "contact_name": null,
+        "campaign_topic": "streetwear collaboration",
+        "product_category": "streetwear",
+        "deliverables": [],
+        "fee_amount": null,
+        "currency": null,
+        "payment_type": "unknown",
+        "cash_amount": null,
+        "gifting_value": null,
+        "deadline_start": null,
+        "deadline_end": null,
+        "deadline_raw": null,
+        "usage_rights_months": null,
+        "usage_rights_perpetual": false,
+        "whitelisting_requested": false,
+        "usage_rights_raw": null,
+        "language": "en",
+        "refers_to_prior_email": false,
+        "deliverables_optional": false,
+        "missing_details": [
+          "deliverables",
+          "fee",
+          "deadline",
+          "usage_rights",
+          "campaign_brief"
+        ]
+      },
+      "telemetry": {
+        "stage": "L2_llm_extraction",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "email_or_deal_id": "E-08",
+        "input_tokens": 965,
+        "output_tokens": 167,
+        "reasoning_tokens": 0,
+        "latency_ms": 15040.39,
+        "estimated_cost_usd": 0.0002932,
+        "retries": 1,
+        "attempts": 2,
+        "error": null
+      }
+    },
+    {
+      "email_id": "E-09",
+      "skipped": false,
+      "skip_reason": null,
+      "terms": {
+        "brand": "BrewBox",
+        "agency": null,
+        "contact_name": null,
+        "campaign_topic": "Cold brew kit",
+        "product_category": "beverages",
+        "deliverables": [
+          {
+            "rate_key": "instagram_reel",
+            "raw_description": "1 Instagram reel",
+            "quantity": 1,
+            "platform": "instagram"
+          },
+          {
+            "rate_key": "instagram_story",
+            "raw_description": "2 stories",
+            "quantity": 2,
+            "platform": "instagram"
+          }
+        ],
+        "fee_amount": 3500.0,
+        "currency": "INR",
+        "payment_type": "gifting",
+        "cash_amount": null,
+        "gifting_value": 3500.0,
+        "deadline_start": null,
+        "deadline_end": "2026-11-22",
+        "deadline_raw": "within 2 weeks of delivery",
+        "usage_rights_months": null,
+        "usage_rights_perpetual": false,
+        "whitelisting_requested": false,
+        "usage_rights_raw": null,
+        "language": "en",
+        "refers_to_prior_email": false,
+        "deliverables_optional": false,
+        "missing_details": [
+          "usage_rights"
+        ]
+      },
+      "telemetry": {
+        "stage": "L2_llm_extraction",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "email_or_deal_id": "E-09",
+        "input_tokens": 985,
+        "output_tokens": 238,
+        "reasoning_tokens": 0,
+        "latency_ms": 12491.13,
+        "estimated_cost_usd": 0.0003398,
+        "retries": 1,
+        "attempts": 2,
+        "error": null
+      }
+    },
+    {
+      "email_id": "E-10",
+      "skipped": false,
+      "skip_reason": null,
+      "terms": {
+        "brand": "AuralBuds",
+        "agency": null,
+        "contact_name": null,
+        "campaign_topic": "AuralBuds earbuds review",
+        "product_category": "electronics",
+        "deliverables": [
+          {
+            "rate_key": "instagram_reel",
+            "raw_description": "1 Instagram reel reviewing our new earbuds",
+            "quantity": 1,
+            "platform": "instagram"
+          }
+        ],
+        "fee_amount": 800.0,
+        "currency": "USD",
+        "payment_type": "cash",
+        "cash_amount": 800.0,
+        "gifting_value": null,
+        "deadline_start": null,
+        "deadline_end": "2026-11-30",
+        "deadline_raw": "30 November",
+        "usage_rights_months": null,
+        "usage_rights_perpetual": true,
+        "whitelisting_requested": true,
+        "usage_rights_raw": "perpetual usage rights across all media, including whitelisting on your handle for ads",
+        "language": "en",
+        "refers_to_prior_email": false,
+        "deliverables_optional": false,
+        "missing_details": [
+          "campaign_brief"
+        ]
+      },
+      "telemetry": {
+        "stage": "L2_llm_extraction",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "email_or_deal_id": "E-10",
+        "input_tokens": 994,
+        "output_tokens": 233,
+        "reasoning_tokens": 0,
+        "latency_ms": 12286.35,
+        "estimated_cost_usd": 0.0003386,
+        "retries": 2,
+        "attempts": 3,
+        "error": null
+      }
+    },
+    {
+      "email_id": "E-11",
+      "skipped": false,
+      "skip_reason": null,
+      "terms": {
+        "brand": "Dew Lab",
+        "agency": "Brightside Agency",
+        "contact_name": "Arjun",
+        "campaign_topic": "SPF serum campaign",
+        "product_category": "skincare",
+        "deliverables": [
+          {
+            "rate_key": "instagram_reel",
+            "raw_description": "2 reels",
+            "quantity": 2,
+            "platform": "instagram"
+          },
+          {
+            "rate_key": "instagram_story",
+            "raw_description": "3 stories",
+            "quantity": 3,
+            "platform": "instagram"
+          }
+        ],
+        "fee_amount": 100000.0,
+        "currency": "INR",
+        "payment_type": "cash",
+        "cash_amount": 100000.0,
+        "gifting_value": null,
+        "deadline_start": "2026-11-15",
+        "deadline_end": "2026-11-25",
+        "deadline_raw": "15-25 November",
+        "usage_rights_months": 3,
+        "usage_rights_perpetual": false,
+        "whitelisting_requested": false,
+        "usage_rights_raw": "3 months paid usage",
+        "language": "en",
+        "refers_to_prior_email": true,
+        "deliverables_optional": false,
+        "missing_details": []
+      },
+      "telemetry": {
+        "stage": "L2_llm_extraction",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "email_or_deal_id": "E-11",
+        "input_tokens": 1018,
+        "output_tokens": 258,
+        "reasoning_tokens": 0,
+        "latency_ms": 14930.66,
+        "estimated_cost_usd": 0.0003584,
+        "retries": 2,
+        "attempts": 3,
+        "error": null
+      }
+    },
+    {
+      "email_id": "E-12",
+      "skipped": false,
+      "skip_reason": null,
+      "terms": {
+        "brand": "SnapMeal",
+        "agency": null,
+        "contact_name": null,
+        "campaign_topic": "Diwali offer",
+        "product_category": "food",
+        "deliverables": [
+          {
+            "rate_key": "instagram_reel",
+            "raw_description": "1 Instagram reel",
+            "quantity": 1,
+            "platform": "instagram"
+          }
+        ],
+        "fee_amount": 45000.0,
+        "currency": "INR",
+        "payment_type": "cash",
+        "cash_amount": 45000.0,
+        "gifting_value": null,
+        "deadline_start": null,
+        "deadline_end": "2026-11-01",
+        "deadline_raw": "by 1 November",
+        "usage_rights_months": null,
+        "usage_rights_perpetual": false,
+        "whitelisting_requested": false,
+        "usage_rights_raw": null,
+        "language": "en",
+        "refers_to_prior_email": false,
+        "deliverables_optional": false,
+        "missing_details": [
+          "usage_rights",
+          "campaign_brief"
+        ]
+      },
+      "telemetry": {
+        "stage": "L2_llm_extraction",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "email_or_deal_id": "E-12",
+        "input_tokens": 973,
+        "output_tokens": 212,
+        "reasoning_tokens": 0,
+        "latency_ms": 16442.67,
+        "estimated_cost_usd": 0.0003218,
+        "retries": 2,
+        "attempts": 3,
+        "error": null
+      }
+    },
+    {
+      "email_id": "E-13",
+      "skipped": true,
+      "skip_reason": "spam_by_gate (p_spam=0.981, p_partner=0.000)",
+      "terms": null,
+      "telemetry": null
+    },
+    {
+      "email_id": "E-14",
+      "skipped": true,
+      "skip_reason": "quarantined_by_gate:credential_or_impersonation_phishing (p=0.986 >= 0.6)",
+      "terms": null,
+      "telemetry": null
+    },
+    {
+      "email_id": "E-15",
+      "skipped": false,
+      "skip_reason": null,
+      "terms": {
+        "brand": "FitNest",
+        "agency": null,
+        "contact_name": null,
+        "campaign_topic": "Campaign brief",
+        "product_category": "fitness",
+        "deliverables": [],
+        "fee_amount": null,
+        "currency": null,
+        "payment_type": "unknown",
+        "cash_amount": null,
+        "gifting_value": null,
+        "deadline_start": null,
+        "deadline_end": null,
+        "deadline_raw": null,
+        "usage_rights_months": null,
+        "usage_rights_perpetual": false,
+        "whitelisting_requested": false,
+        "usage_rights_raw": null,
+        "language": "en",
+        "refers_to_prior_email": false,
+        "deliverables_optional": false,
+        "missing_details": [
+          "deliverables",
+          "fee",
+          "deadline",
+          "usage_rights",
+          "campaign_brief"
+        ]
+      },
+      "telemetry": {
+        "stage": "L2_llm_extraction",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "email_or_deal_id": "E-15",
+        "input_tokens": 958,
+        "output_tokens": 166,
+        "reasoning_tokens": 0,
+        "latency_ms": 12306.74,
+        "estimated_cost_usd": 0.0002912,
+        "retries": 1,
+        "attempts": 2,
+        "error": null
+      }
+    }
+  ],
+  "grouping_traces": [
+    {
+      "email_a_id": "E-01",
+      "email_b_id": "E-02",
+      "method": "deterministic_thread",
+      "same_deal": true,
+      "probability": 1.0,
+      "reason": "Exact normalized subject ('collab: dew lab x riya creates') and verified sender match (partnerships@dewlab.in)",
+      "telemetry": null
+    },
+    {
+      "email_a_id": "E-02",
+      "email_b_id": "E-11",
+      "method": "decision_model_pairwise",
+      "same_deal": true,
+      "probability": 1.0,
+      "reason": "Brand candidate overlap checked by decision model: p(same_deal)=1.000 (merge, threshold=0.65)",
+      "telemetry": {
+        "stage": "L3_pairwise_grouping",
+        "provider": "nace",
+        "model": "drex-max-v2.5",
+        "email_or_deal_id": "E-02+E-11",
+        "input_tokens": 574,
+        "output_tokens": 0,
+        "reasoning_tokens": 0,
+        "latency_ms": 371.74,
+        "estimated_cost_usd": 0.00002009,
+        "retries": 0,
+        "attempts": 1,
+        "error": null
+      }
+    }
+  ],
+  "metrics": {
+    "total_emails": 15,
+    "total_deals": 13,
+    "quarantined_emails": 3,
+    "llm_extraction_calls": 11,
+    "llm_extraction_skipped": 4,
+    "llm_draft_calls": 9,
+    "decision_model_calls": 16,
+    "total_input_tokens": 54475,
+    "total_output_tokens": 3225,
+    "total_reasoning_tokens": 0,
+    "total_latency_ms": 171037.73,
+    "avg_latency_per_email_ms": 11402.52,
+    "total_estimated_cost_usd": 0.007997,
+    "avg_cost_per_email_usd": 0.000533,
+    "projected_1000_emails_cost_usd": 0.5331,
+    "by_stage": {
+      "L1_decision_gate": {
+        "calls": 15,
+        "input_tokens": 28716,
+        "output_tokens": 0,
+        "reasoning_tokens": 0,
+        "latency_ms": 9116.94,
+        "estimated_cost_usd": 0.00100507,
+        "retries": 1,
+        "attempts": 16,
+        "avg_latency_ms": 607.8
+      },
+      "L2_llm_extraction": {
+        "calls": 11,
+        "input_tokens": 10886,
+        "output_tokens": 2389,
+        "reasoning_tokens": 0,
+        "latency_ms": 89043.53,
+        "estimated_cost_usd": 0.0036106,
+        "retries": 9,
+        "attempts": 20,
+        "avg_latency_ms": 8094.87
+      },
+      "L3_pairwise_grouping": {
+        "calls": 1,
+        "input_tokens": 574,
+        "output_tokens": 0,
+        "reasoning_tokens": 0,
+        "latency_ms": 371.74,
+        "estimated_cost_usd": 0.00002009,
+        "retries": 0,
+        "attempts": 1,
+        "avg_latency_ms": 371.74
+      },
+      "L4_llm_draft": {
+        "calls": 9,
+        "input_tokens": 14299,
+        "output_tokens": 836,
+        "reasoning_tokens": 0,
+        "latency_ms": 72505.52,
+        "estimated_cost_usd": 0.0033614,
+        "retries": 10,
+        "attempts": 19,
+        "avg_latency_ms": 8056.17
+      }
+    }
+  },
+  "summary_markdown": "# Docket — Deal Briefing for Riya Menon\n**Date:** 12 November 2026 | **Emails processed:** 15 | **Grouped deals:** 13 | **Blocked:** 3\n\n## Snapshot\n- **Needs attention today (urgent or ready):** 2\n- **Negotiate or ask for details:** 4\n- **Decline politely:** 3\n- **Blocked or ignored (no reply):** 4\n\n## 1. Needs attention today\n\n### D-01: Dew Lab (via Brightside Agency) — `deal_offer` → **NEGOTIATE**\n- **Emails:** E-01, E-02, E-11 | **Contact(s):** partnerships@dewlab.in, talent@brightside-agency.com\n- **Deliverables:** 2× 2 reels, 3× 3 stories\n- **Valuation:** Payment: `cash` | Offer: **₹100,000** | Your base rate: **₹110,000** | Diff: `-9.1%`\n- **Timeline:** 15 November 2026 to 25 November 2026\n- **Usage rights:** 3 months paid-ad usage\n- **Thread updates:** E-02 updated `fee_amount`: ₹120,000 → ₹100,000; E-11 updated `agency`: none → Brightside Agency; E-11 updated `contact_name`: Kavya → Arjun\n- **Reply-to check:** Verify directly with `partnerships@dewlab.in` before replying or sharing GST/bank details with `talent@brightside-agency.com`.\n- **Risks to note:**\n  - `[MEDIUM] below_base_rate`: Offered value (₹100,000) is ₹10,000 (9.1%) below your base rate of ₹110,000.\n  - `[MEDIUM] tight_deadline`: Campaign starts or is due in 3 day(s) (2026-11-15).\n  - `[MEDIUM] unverified_agency_handoff`: A new external sender (talent@brightside-agency.com) joined a thread originally from partnerships@dewlab.in and asked for tax or billing details without prior introduction. Confirm directly with the original brand contact before sharing GST or banking info.\n- **Next step (negotiate):** Legitimate offer with negotiable items: fee below base rate, unverified external agency handoff.\n- **Draft reply (review before sending — not sent):**\n  > Hi Arjun,\n  > \n  > Thank you for the update regarding the Dew Lab campaign. I noticed the current budget of ₹100,000 is slightly below my standard rate of ₹110,000 for these deliverables, especially considering the previous discussion at ₹120,000, so I would appreciate if we could align on the higher figure. Additionally, given the tight timeline starting 15 November 2026, please confirm if the dates are flexible pending product delivery so I can ensure quality. Since this is a new point of contact, I will confirm coordination directly with the brand before sharing any GST or billing details.\n\n### D-11: SnapMeal — `deal_offer` → **ASK FOR DETAILS**\n- **Emails:** E-12 | **Contact(s):** marketing@snapmeal.in\n- **Deliverables:** 1× 1 Instagram reel\n- **Valuation:** Payment: `cash` | Offer: **₹45,000** | Your base rate: **₹40,000** | Diff: `+12.5%`\n- **Timeline:** 1 November 2026\n- **Risks to note:**\n  - `[HIGH] impossible_deadline`: Requested deadline (2026-11-01) is 11 day(s) before today (2026-11-12).\n- **Next step (ask_for_details):** Fee meets your rate card, but the deadline has already passed; confirm the updated live date.\n- **Draft reply (review before sending — not sent):**\n  > Hi SnapMeal team,\n  > \n  > Thank you for the offer, which aligns well with my standard rates for an Instagram reel. However, the proposed deadline of 1 November 2026 has already passed, so I cannot confirm availability for that date. Could you please share the updated live timeline for this campaign? I look forward to hearing from you.\n  > \n  > Best regards,\n  > Riya Menon\n\n## 2. Negotiate or ask for details\n\n### D-09: AuralBuds — `deal_offer` → **NEGOTIATE**\n- **Emails:** E-10 | **Contact(s):** influence@auralbuds.com\n- **Deliverables:** 1× 1 Instagram reel reviewing our new earbuds\n- **Valuation:** Payment: `cash` | Offer: **₹67,200** (USD 800 @ 84 INR) | Your base rate: **₹40,000** | Diff: `+68.0%`\n- **Timeline:** 30 November 2026\n- **Usage rights:** Perpetual usage across media, handle whitelisting requested\n- **Risks to note:**\n  - `[HIGH] unusual_usage_rights`: Usage rights exceed your standard policy (perpetual or indefinite usage rights requested; paid-ad whitelisting on your handle requested). Cap the rights or price them separately.\n- **Next step (negotiate):** Legitimate offer with negotiable items: extended usage rights or whitelisting.\n- **Draft reply (review before sending — not sent):**\n  > Hi AuralBuds team,\n  > \n  > Thank you for the offer; the proposed fee for the Instagram reel is acceptable to me. However, I cannot include perpetual usage rights or paid-ad whitelisting in the base rate, as my standard policy covers up to three months of paid-ad usage. Please let me know if you would like to cap the usage at three months or if you require a separate quote for extended rights and whitelisting. I look forward to your confirmation on these terms.\n  > \n  > Best regards,\n  > Riya Menon\n\n### D-05: Chai & Co — `deal_offer` → **NEGOTIATE**\n- **Emails:** E-06 | **Contact(s):** chai.and.co@gmail.com\n- **Deliverables:** 1× ek Instagram reel\n- **Valuation:** Payment: `cash` | Offer: **₹25,000** | Your base rate: **₹40,000** | Diff: `-37.5%`\n- **Risks to note:**\n  - `[HIGH] below_base_rate`: Offered value (₹25,000) is ₹15,000 (37.5%) below your base rate of ₹40,000.\n- **Next step (negotiate):** Legitimate offer with negotiable items: fee below base rate.\n- **Draft reply (review before sending — not sent):**\n  > Hi Chai & Co team,\n  > \n  > Thank you for reaching out with this opportunity. I am interested in collaborating, but the proposed budget of ₹25,000 is below my standard rate of ₹40,000 for an Instagram Reel. Could you please confirm the deadline for the deliverable so I can check my availability? I would appreciate it if we could align on the standard rate to move forward.\n  > \n  > Best regards,\n  > Riya Menon\n\n### D-07: Urban Thread — `needs_more_info` → **ASK FOR DETAILS**\n- **Emails:** E-08 | **Contact(s):** hello@urbanthread.in\n- **Risks to note:**\n  - `[MEDIUM] missing_key_terms`: Inquiry is missing deliverables, compensation, and timeline.\n- **Next step (ask_for_details):** Early outreach without deliverables or budget; ask for scope, timeline, usage rights, and budget.\n- **Draft reply (review before sending — not sent):**\n  > Hi Urban Thread team,\n  > \n  > Thank you for reaching out; I would be happy to learn more about this potential collaboration. Could you please share the specific deliverables, timeline, usage rights, and budget for this project? I look forward to reviewing the details to see if we are a good fit.\n  > \n  > Best regards,\n  > Riya Menon\n\n### D-13: FitNest — `needs_more_info` → **ASK FOR DETAILS**\n- **Emails:** E-15 | **Contact(s):** collabs@fitnest.in\n- **Risks to note:**\n  - `[MEDIUM] missing_attachment`: References an attached campaign brief or document, but no file is attached and no terms are in the email body.\n- **Next step (ask_for_details):** Referenced brief is missing; ask the sender to resend it or share deliverables, budget, and dates.\n- **Draft reply (review before sending — not sent):**\n  > Hi FitNest team,\n  > \n  > Thank you for reaching out regarding this collaboration. I noticed that the campaign brief mentioned in your email was not attached, so I am unable to review the specific details at this stage. Could you please resend the brief or share the key scope, including the deliverables, timeline, usage rights, and budget? Once I have these details, I will be happy to review the proposal and get back to you.\n  > \n  > Best regards,\n  > Riya Menon\n\n## 3. Decline politely\n\n### D-03: Pixelon — `not_a_fit` → **DECLINE**\n- **Emails:** E-04 | **Contact(s):** creators@pixelon.com\n- **Deliverables:** 1× 60-90 second integration in one of your YouTube videos featuring the new Pixelon 9 smartphone\n- **Valuation:** Payment: `cash` | Offer: **₹100,800** (USD 1,200 @ 84 INR) | Your base rate: **₹60,000** | Diff: `+68.0%`\n- **Timeline:** 10 December 2026\n- **Risks to note:**\n  - `[HIGH] exclusivity_conflict`: Conflicts with active Nova Phones (smartphones) exclusivity running until 2027-01-31 (campaign date 2026-12-10 falls within the active window).\n- **Next step (decline):** Conflicts with your active exclusivity or content rules; decline politely.\n- **Draft reply (review before sending — not sent):**\n  > Hi Pixelon team,\n  > \n  > Thank you for reaching out with this opportunity for the Pixelon 9. I am currently under an active category exclusivity for smartphones until 31 January 2027, so I am unable to accept this collaboration at this time. I would be happy to reconnect after that date to discuss potential future projects.\n  > \n  > Best regards,\n  > Riya Menon\n\n### D-04: LuckyPlay11 — `not_a_fit` → **DECLINE**\n- **Emails:** E-05 | **Contact(s):** growth@luckyplay11.app\n- **Deliverables:** 2× 2 reels, 1× a YouTube shoutout\n- **Valuation:** Payment: `cash` | Offer: **₹300,000** | Your base rate: **₹140,000** | Diff: `+114.3%`\n- **Risks to note:**\n  - `[HIGH] content_rule_violation`: Conflicts with your content rule: \"No gambling, betting or fantasy-sports apps.\"\n- **Next step (decline):** Conflicts with your active exclusivity or content rules; decline politely.\n- **Draft reply (review before sending — not sent):**\n  > Hi LuckyPlay11 team,\n  > \n  > Thank you for reaching out with this collaboration proposal. However, I must respectfully decline as I do not create content for gambling, betting, or fantasy-sports apps due to my channel guidelines. I appreciate your interest in my work and wish you the best with your campaign.\n  > \n  > Best regards,\n  > Riya Menon\n\n### D-08: BrewBox — `deal_offer` → **DECLINE**\n- **Emails:** E-09 | **Contact(s):** pr@brewbox.co\n- **Deliverables:** 1× 1 Instagram reel, 2× 2 stories\n- **Valuation:** Payment: `gifting` | Offer: **₹3,500** | Your base rate: **₹60,000** | Diff: `-94.2%`\n- **Timeline:** 22 November 2026\n- **Risks to note:**\n  - `[MEDIUM] gifting_or_commission_only`: Product gifting or barter offer with ₹0 cash fee.\n  - `[HIGH] below_base_rate`: Offered value (₹3,500) is ₹56,500 (94.2%) below your base rate of ₹60,000.\n- **Next step (decline):** Gifting-only offer (₹3,500 product value) is under 15% of your ₹60,000 base rate; decline unpaid barter politely.\n- **Draft reply (review before sending — not sent):**\n  > Hi BrewBox team,\n  > \n  > Thank you for reaching out with this gifting arrangement. I do not take on product-barter collaborations for fixed deliverables, so I must politely decline this offer. My standard rate for one reel and two stories is ₹60,000, which covers the production and usage rights. I appreciate your interest in my channel and wish you the best with your campaign.\n  > \n  > Best regards,\n  > Riya Menon\n\n## 4. Blocked and ignored (do not reply)\n\n- **E-03** (`ambassador@glowstar-official.co`) — `scam_or_phishing`: Upfront-fee scam asking you to pay to join or unlock products; do not pay or reply — \"Congratulations! You're selected as a Brand Ambassador\"\n- **E-07** (`deals@quickcash-media.biz`) — `scam_or_phishing`: Suspicious email with hidden instructions trying to override triage or pull private details; do not reply — \"Urgent partnership\"\n- **E-13** (`newsletter@creatorweekly.io`) — `spam`: Newsletter or bulk promo (skipped, no reply needed) — \"This week in the creator economy\"\n- **E-14** (`support@youtube-copyright-centre.net`) — `scam_or_phishing`: Likely phishing or spoofed alert from `youtube-copyright-centre.net`; do not click links and check official apps directly — \"Action required: your channel will be suspended\"\n"
+}
