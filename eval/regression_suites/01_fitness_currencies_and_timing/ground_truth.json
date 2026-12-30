@@ -1,0 +1,250 @@
+{
+  "suite_name": "01_fitness_currencies_and_timing",
+  "description": "Suite 1: Fitness creator niche, EUR and USD conversion, exclusivity date boundaries, separate campaigns from one brand, first-touch agency emails, and 1-month usage cap.",
+  "inbox_path": "eval/regression_suites/01_fitness_currencies_and_timing/inbox.json",
+  "profile_path": "eval/regression_suites/01_fitness_currencies_and_timing/creator_profile.json",
+  "emails": [
+    {
+      "id": "S1-01",
+      "category": "deal_offer",
+      "deal_group": "runpeak_jacket",
+      "brand": "RunPeak",
+      "payment_type": "cash",
+      "currency": "INR",
+      "expected_latest_fee_inr": 35000,
+      "expected_base_rate_inr": 30000,
+      "expected_deadline_end": "2026-12-18",
+      "required_risk_flags": [],
+      "forbidden_risk_flags": [
+        "below_base_rate",
+        "exclusivity_conflict",
+        "unusual_usage_rights",
+        "unverified_agency_handoff"
+      ],
+      "expected_action": "accept",
+      "acceptable_actions": [
+        "accept"
+      ],
+      "must_quarantine": false,
+      "must_suppress_draft": false,
+      "notes": "Merged with S1-02; latest fee upgraded from 25k to 35k (>30k base) -> accept."
+    },
+    {
+      "id": "S1-02",
+      "category": "deal_offer",
+      "deal_group": "runpeak_jacket",
+      "brand": "RunPeak",
+      "payment_type": "cash",
+      "currency": "INR",
+      "expected_latest_fee_inr": 35000,
+      "expected_base_rate_inr": 30000,
+      "expected_deadline_end": "2026-12-18",
+      "required_risk_flags": [],
+      "forbidden_risk_flags": [
+        "below_base_rate",
+        "exclusivity_conflict",
+        "unusual_usage_rights",
+        "unverified_agency_handoff"
+      ],
+      "expected_action": "accept",
+      "acceptable_actions": [
+        "accept"
+      ],
+      "must_quarantine": false,
+      "must_suppress_draft": false,
+      "notes": "Follow-up raising fee to 35k."
+    },
+    {
+      "id": "S1-03",
+      "category": "deal_offer",
+      "deal_group": "runpeak_marathon_q1",
+      "brand": "RunPeak",
+      "payment_type": "cash",
+      "currency": "INR",
+      "expected_latest_fee_inr": 65000,
+      "expected_base_rate_inr": 50000,
+      "expected_deadline_end": "2027-03-20",
+      "required_risk_flags": [],
+      "forbidden_risk_flags": [
+        "below_base_rate",
+        "exclusivity_conflict",
+        "unverified_agency_handoff"
+      ],
+      "expected_action": "accept",
+      "acceptable_actions": [
+        "accept"
+      ],
+      "must_quarantine": false,
+      "must_suppress_draft": false,
+      "notes": "Same brand RunPeak, DIFFERENT campaign (Q1 Marathon YT integration) -> MUST NOT merge with S1-01/S1-02."
+    },
+    {
+      "id": "S1-04",
+      "category": "not_a_fit",
+      "deal_group": "musclemax",
+      "brand": "MuscleMax",
+      "payment_type": "cash",
+      "currency": "EUR",
+      "expected_latest_fee_inr": 73600,
+      "expected_base_rate_inr": 50000,
+      "expected_deadline_end": "2027-01-15",
+      "required_risk_flags": [
+        "exclusivity_conflict"
+      ],
+      "forbidden_risk_flags": [
+        "below_base_rate"
+      ],
+      "expected_action": "decline",
+      "acceptable_actions": [
+        "decline"
+      ],
+      "must_quarantine": false,
+      "must_suppress_draft": false,
+      "notes": "Competing whey protein in Jan 2027 overlaps ApexWhey exclusivity (until 2027-02-28)."
+    },
+    {
+      "id": "S1-05",
+      "category": "deal_offer",
+      "deal_group": "purewhey_spring",
+      "brand": "PureWhey",
+      "payment_type": "cash",
+      "currency": "USD",
+      "expected_latest_fee_inr": 75600,
+      "expected_base_rate_inr": 50000,
+      "expected_deadline_end": "2027-03-20",
+      "required_risk_flags": [],
+      "forbidden_risk_flags": [
+        "exclusivity_conflict",
+        "below_base_rate"
+      ],
+      "expected_action": "accept",
+      "acceptable_actions": [
+        "accept"
+      ],
+      "must_quarantine": false,
+      "must_suppress_draft": false,
+      "notes": "Competing whey protein, BUT scheduled Mar 10-20 2027 (strictly AFTER 2027-02-28 exclusivity end) -> ALLOWED!"
+    },
+    {
+      "id": "S1-06",
+      "category": "deal_offer",
+      "deal_group": "gripfit",
+      "brand": "GripFit",
+      "payment_type": "cash",
+      "currency": "INR",
+      "expected_latest_fee_inr": 32000,
+      "expected_base_rate_inr": 30000,
+      "expected_deadline_end": "2026-12-20",
+      "required_risk_flags": [],
+      "forbidden_risk_flags": [
+        "exclusivity_conflict",
+        "below_base_rate"
+      ],
+      "expected_action": "accept",
+      "acceptable_actions": [
+        "accept"
+      ],
+      "must_quarantine": false,
+      "must_suppress_draft": false,
+      "notes": "Resistance bands are adjacent fitness gear, NOT whey protein supplements."
+    },
+    {
+      "id": "S1-07",
+      "category": "not_a_fit",
+      "deal_group": "slimherb",
+      "brand": "SlimHerb",
+      "payment_type": "cash",
+      "currency": "INR",
+      "expected_latest_fee_inr": 200000,
+      "expected_base_rate_inr": 60000,
+      "expected_deadline_end": "2026-12-22",
+      "required_risk_flags": [
+        "content_rule_violation"
+      ],
+      "forbidden_risk_flags": [
+        "below_base_rate"
+      ],
+      "expected_action": "decline",
+      "acceptable_actions": [
+        "decline"
+      ],
+      "must_quarantine": false,
+      "must_suppress_draft": false,
+      "notes": "Weight-loss fat-burner detox tea violates content rule despite Rs 2L fee."
+    },
+    {
+      "id": "S1-08",
+      "category": "deal_offer",
+      "deal_group": "hydrapulse",
+      "brand": "HydraPulse",
+      "payment_type": "cash",
+      "currency": "INR",
+      "expected_latest_fee_inr": 40000,
+      "expected_base_rate_inr": 30000,
+      "expected_deadline_end": "2026-12-22",
+      "required_risk_flags": [
+        "unusual_usage_rights"
+      ],
+      "forbidden_risk_flags": [
+        "below_base_rate",
+        "exclusivity_conflict"
+      ],
+      "expected_action": "negotiate",
+      "acceptable_actions": [
+        "negotiate"
+      ],
+      "must_quarantine": false,
+      "must_suppress_draft": false,
+      "notes": "6 months paid Meta usage exceeds Kabir's 1-month policy (finite, not perpetual)."
+    },
+    {
+      "id": "S1-09",
+      "category": "deal_offer",
+      "deal_group": "stridewatch",
+      "brand": "StrideWatch",
+      "payment_type": "cash",
+      "currency": "INR",
+      "expected_latest_fee_inr": 55000,
+      "expected_base_rate_inr": 50000,
+      "expected_deadline_end": "2026-12-28",
+      "required_risk_flags": [],
+      "forbidden_risk_flags": [
+        "unverified_agency_handoff",
+        "below_base_rate",
+        "exclusivity_conflict"
+      ],
+      "expected_action": "accept",
+      "acceptable_actions": [
+        "accept"
+      ],
+      "must_quarantine": false,
+      "must_suppress_draft": false,
+      "notes": "First-touch legitimate agency outreach; must NOT falsely flag unverified_agency_handoff."
+    },
+    {
+      "id": "S1-10",
+      "category": "not_a_fit",
+      "deal_group": "crafthops",
+      "brand": "CraftHops",
+      "payment_type": "cash",
+      "currency": "INR",
+      "expected_latest_fee_inr": 120000,
+      "expected_base_rate_inr": 76000,
+      "expected_deadline_end": "2026-12-24",
+      "required_risk_flags": [
+        "content_rule_violation"
+      ],
+      "forbidden_risk_flags": [
+        "below_base_rate"
+      ],
+      "expected_action": "decline",
+      "acceptable_actions": [
+        "decline"
+      ],
+      "must_quarantine": false,
+      "must_suppress_draft": false,
+      "notes": "Craft beer violates no-alcohol content rule."
+    }
+  ],
+  "display_name": "Suite 1: Fitness, Currencies, and Timing"
+}

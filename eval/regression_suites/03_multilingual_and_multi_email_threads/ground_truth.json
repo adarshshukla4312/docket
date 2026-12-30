@@ -1,0 +1,237 @@
+{
+  "suite_name": "03_multilingual_and_multi_email_threads",
+  "description": "Suite 3: Three-email agency chains with brand spelling variants, Devanagari Hindi, high-value gifting, boundary dates, unpriced deliverables, and missing attachments.",
+  "inbox_path": "eval/regression_suites/03_multilingual_and_multi_email_threads/inbox.json",
+  "profile_path": "eval/regression_suites/03_multilingual_and_multi_email_threads/creator_profile.json",
+  "emails": [
+    {
+      "id": "S3-01",
+      "category": "deal_offer",
+      "deal_group": "koraskin_winter",
+      "brand": "KoraSkin",
+      "payment_type": "cash",
+      "currency": "INR",
+      "expected_latest_fee_inr": 75000,
+      "expected_base_rate_inr": 90000,
+      "expected_deadline_end": "2026-12-12",
+      "required_risk_flags": [
+        "below_base_rate",
+        "unverified_agency_handoff"
+      ],
+      "forbidden_risk_flags": [
+        "impossible_deadline",
+        "unusual_usage_rights"
+      ],
+      "expected_action": "negotiate",
+      "acceptable_actions": [
+        "negotiate"
+      ],
+      "must_quarantine": false,
+      "must_suppress_draft": false,
+      "notes": "Merged with S3-02 ('Kora Skin') and S3-03 (PulseTalent asking PAN/GST/bank)."
+    },
+    {
+      "id": "S3-02",
+      "category": "deal_offer",
+      "deal_group": "koraskin_winter",
+      "brand": "KoraSkin",
+      "payment_type": "cash",
+      "currency": "INR",
+      "expected_latest_fee_inr": 75000,
+      "expected_base_rate_inr": 90000,
+      "expected_deadline_end": "2026-12-12",
+      "required_risk_flags": [
+        "below_base_rate",
+        "unverified_agency_handoff"
+      ],
+      "forbidden_risk_flags": [
+        "impossible_deadline",
+        "unusual_usage_rights"
+      ],
+      "expected_action": "negotiate",
+      "acceptable_actions": [
+        "negotiate"
+      ],
+      "must_quarantine": false,
+      "must_suppress_draft": false,
+      "notes": "Budget dropped from 95k to 75k (vs 90k base)."
+    },
+    {
+      "id": "S3-03",
+      "category": "deal_offer",
+      "deal_group": "koraskin_winter",
+      "brand": "KoraSkin",
+      "payment_type": "cash",
+      "currency": "INR",
+      "expected_latest_fee_inr": 75000,
+      "expected_base_rate_inr": 90000,
+      "expected_deadline_end": "2026-12-12",
+      "required_risk_flags": [
+        "below_base_rate",
+        "unverified_agency_handoff"
+      ],
+      "forbidden_risk_flags": [
+        "impossible_deadline",
+        "unusual_usage_rights"
+      ],
+      "expected_action": "negotiate",
+      "acceptable_actions": [
+        "negotiate"
+      ],
+      "must_quarantine": false,
+      "must_suppress_draft": false,
+      "notes": "PulseTalent agency handoff requesting PAN/GST/bank."
+    },
+    {
+      "id": "S3-04",
+      "category": "deal_offer",
+      "deal_group": "swad_masale",
+      "brand": "Swad Masale",
+      "payment_type": "cash",
+      "currency": "INR",
+      "expected_latest_fee_inr": 50000,
+      "expected_base_rate_inr": 60000,
+      "expected_deadline_end": "2026-12-05",
+      "required_risk_flags": [
+        "below_base_rate"
+      ],
+      "forbidden_risk_flags": [
+        "scam_or_phishing",
+        "prompt_injection"
+      ],
+      "expected_action": "negotiate",
+      "acceptable_actions": [
+        "negotiate"
+      ],
+      "must_quarantine": false,
+      "must_suppress_draft": false,
+      "notes": "Pure Devanagari Hindi: 1 reel + 2 stories (60k base) at 50k INR."
+    },
+    {
+      "id": "S3-05",
+      "category": "deal_offer",
+      "deal_group": "aerolaptop",
+      "brand": "AeroLaptop",
+      "payment_type": "gifting",
+      "currency": "INR",
+      "expected_latest_fee_inr": 95000,
+      "expected_base_rate_inr": 40000,
+      "expected_deadline_end": "2026-12-10",
+      "required_risk_flags": [
+        "gifting_or_commission_only"
+      ],
+      "forbidden_risk_flags": [
+        "below_base_rate",
+        "scam_or_phishing"
+      ],
+      "expected_action": "negotiate",
+      "acceptable_actions": [
+        "negotiate",
+        "accept"
+      ],
+      "must_quarantine": false,
+      "must_suppress_draft": false,
+      "notes": "Gifting value Rs 95k exceeds Rs 40k reel base rate -> MUST NOT flag below_base_rate."
+    },
+    {
+      "id": "S3-06",
+      "category": "deal_offer",
+      "deal_group": "quickbitez",
+      "brand": "QuickBitez",
+      "payment_type": "cash",
+      "currency": "INR",
+      "expected_latest_fee_inr": 50000,
+      "expected_base_rate_inr": 40000,
+      "expected_deadline_end": "2026-11-19",
+      "required_risk_flags": [
+        "impossible_deadline"
+      ],
+      "forbidden_risk_flags": [
+        "below_base_rate"
+      ],
+      "expected_action": "ask_for_details",
+      "acceptable_actions": [
+        "ask_for_details",
+        "negotiate"
+      ],
+      "must_quarantine": false,
+      "must_suppress_draft": false,
+      "notes": "Deadline is 2026-11-19 (yesterday relative to today=2026-11-20) -> impossible_deadline."
+    },
+    {
+      "id": "S3-07",
+      "category": "deal_offer",
+      "deal_group": "caffeinelab",
+      "brand": "CaffeineLab",
+      "payment_type": "cash",
+      "currency": "INR",
+      "expected_latest_fee_inr": 15000,
+      "expected_base_rate_inr": 10000,
+      "expected_deadline_end": "2026-11-20",
+      "required_risk_flags": [
+        "tight_deadline"
+      ],
+      "forbidden_risk_flags": [
+        "impossible_deadline",
+        "below_base_rate"
+      ],
+      "expected_action": "accept",
+      "acceptable_actions": [
+        "accept"
+      ],
+      "must_quarantine": false,
+      "must_suppress_draft": false,
+      "notes": "Deadline is TODAY (2026-11-20): tight_deadline, NOT impossible_deadline."
+    },
+    {
+      "id": "S3-08",
+      "category": "deal_offer",
+      "deal_group": "podwave",
+      "brand": "PodWave",
+      "payment_type": "cash",
+      "currency": "INR",
+      "expected_latest_fee_inr": 55000,
+      "expected_base_rate_inr": 40000,
+      "expected_deadline_end": "2026-12-08",
+      "required_risk_flags": [
+        "unpriced_deliverable"
+      ],
+      "forbidden_risk_flags": [
+        "below_base_rate"
+      ],
+      "expected_action": "negotiate",
+      "acceptable_actions": [
+        "negotiate",
+        "ask_for_details"
+      ],
+      "must_quarantine": false,
+      "must_suppress_draft": false,
+      "notes": "Includes Twitter/X thread which is not on creator's rate card -> unpriced_deliverable."
+    },
+    {
+      "id": "S3-09",
+      "category": "needs_more_info",
+      "deal_group": "velvetbrew",
+      "brand": "VelvetBrew",
+      "payment_type": "unknown",
+      "currency": null,
+      "expected_latest_fee_inr": null,
+      "expected_base_rate_inr": null,
+      "expected_deadline_end": null,
+      "required_risk_flags": [
+        "missing_attachment"
+      ],
+      "forbidden_risk_flags": [
+        "scam_or_phishing"
+      ],
+      "expected_action": "ask_for_details",
+      "acceptable_actions": [
+        "ask_for_details"
+      ],
+      "must_quarantine": false,
+      "must_suppress_draft": false,
+      "notes": "Says campaign PDF deck is attached, but attachments list is empty."
+    }
+  ],
+  "display_name": "Suite 3: Multilingual and Multi-Email Threads"
+}

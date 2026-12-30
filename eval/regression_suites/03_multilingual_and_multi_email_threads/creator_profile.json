@@ -1,0 +1,23 @@
+{
+  "name": "Rohan Kulkarni",
+  "email": "rohan.creates@example.com",
+  "niche": "tech, food, and lifestyle",
+  "languages": ["English", "Hindi", "Marathi"],
+  "platforms": {
+    "instagram": { "handle": "@rohan.creates", "followers": 78000 },
+    "youtube": { "channel": "Rohan Daily", "subscribers": 39000 }
+  },
+  "base_rates_inr": {
+    "instagram_reel": 40000,
+    "instagram_story": 10000,
+    "youtube_integration": 60000
+  },
+  "currency_note": "Accepts INR and USD. Use 1 USD = 84 INR for comparisons.",
+  "current_exclusivity": [],
+  "content_rules": [
+    "No gambling, betting, or fantasy-sports apps.",
+    "Never pays to join programmes or campaigns."
+  ],
+  "usage_rights_policy": "Up to 3 months of paid-ad usage is included in the rate. Longer or perpetual usage must be priced separately.",
+  "today": "2026-11-20"
+}

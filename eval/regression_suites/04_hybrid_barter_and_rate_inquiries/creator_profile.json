@@ -1,0 +1,30 @@
+{
+  "name": "Ananya Das",
+  "email": "ananya.style@example.com",
+  "niche": "fashion and lifestyle",
+  "languages": ["English", "Hindi"],
+  "platforms": {
+    "instagram": { "handle": "@ananya.style", "followers": 95000 },
+    "youtube": { "channel": "Ananya Edit", "subscribers": 44000 }
+  },
+  "base_rates_inr": {
+    "instagram_reel": 40000,
+    "instagram_story": 10000,
+    "youtube_integration": 60000
+  },
+  "currency_note": "Accepts INR and USD. Use 1 USD = 84 INR for comparisons.",
+  "current_exclusivity": [
+    {
+      "brand": "StrideX",
+      "category": "running shoes",
+      "until": "2027-04-01",
+      "terms": "No sponsored content for competing running shoe brands until the end date."
+    }
+  ],
+  "content_rules": [
+    "No crypto, bitcoin, or trading-signal promotions.",
+    "Never pays to join programmes or campaigns."
+  ],
+  "usage_rights_policy": "Up to 3 months of paid-ad usage is included in the rate. Whitelisting or longer usage must be priced separately.",
+  "today": "2026-11-15"
+}

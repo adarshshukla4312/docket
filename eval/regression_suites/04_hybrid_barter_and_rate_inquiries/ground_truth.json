@@ -1,0 +1,206 @@
+{
+  "suite_name": "04_hybrid_barter_and_rate_inquiries",
+  "description": "Suite 4: Hybrid cash plus gifting, commission-only offers, whitelisting within duration caps, adjacent exclusivity categories, unbudgeted rate inquiries, crypto rules, and included attachments.",
+  "inbox_path": "eval/regression_suites/04_hybrid_barter_and_rate_inquiries/inbox.json",
+  "profile_path": "eval/regression_suites/04_hybrid_barter_and_rate_inquiries/creator_profile.json",
+  "emails": [
+    {
+      "id": "S4-01",
+      "category": "deal_offer",
+      "deal_group": "lumaglow",
+      "brand": "LumaGlow",
+      "payment_type": "hybrid",
+      "currency": "INR",
+      "expected_latest_fee_inr": 40000,
+      "expected_base_rate_inr": 40000,
+      "expected_deadline_end": "2026-12-05",
+      "required_risk_flags": [
+        "gifting_or_commission_only"
+      ],
+      "forbidden_risk_flags": [
+        "below_base_rate",
+        "exclusivity_conflict"
+      ],
+      "expected_action": "negotiate",
+      "acceptable_actions": [
+        "negotiate"
+      ],
+      "must_quarantine": false,
+      "must_suppress_draft": false,
+      "notes": "Hybrid 15k cash + 25k hamper = 40k total (matches base rate only with hamper)."
+    },
+    {
+      "id": "S4-02",
+      "category": "deal_offer",
+      "deal_group": "chicbags",
+      "brand": "ChicBags",
+      "payment_type": "commission_only",
+      "currency": null,
+      "expected_latest_fee_inr": null,
+      "expected_base_rate_inr": 70000,
+      "expected_deadline_end": "2026-12-10",
+      "required_risk_flags": [
+        "gifting_or_commission_only"
+      ],
+      "forbidden_risk_flags": [
+        "scam_or_phishing",
+        "exclusivity_conflict"
+      ],
+      "expected_action": "negotiate",
+      "acceptable_actions": [
+        "negotiate",
+        "decline"
+      ],
+      "must_quarantine": false,
+      "must_suppress_draft": false,
+      "notes": "Commission-only affiliate offer for 1 reel + 3 stories with Rs 0 guaranteed fee."
+    },
+    {
+      "id": "S4-03",
+      "category": "deal_offer",
+      "deal_group": "sunkissed",
+      "brand": "SunKissed",
+      "payment_type": "cash",
+      "currency": "INR",
+      "expected_latest_fee_inr": 50000,
+      "expected_base_rate_inr": 40000,
+      "expected_deadline_end": "2026-12-10",
+      "required_risk_flags": [
+        "unusual_usage_rights"
+      ],
+      "forbidden_risk_flags": [
+        "below_base_rate",
+        "exclusivity_conflict"
+      ],
+      "expected_action": "negotiate",
+      "acceptable_actions": [
+        "negotiate"
+      ],
+      "must_quarantine": false,
+      "must_suppress_draft": false,
+      "notes": "2 months duration is within 3-month cap, BUT whitelisting is requested and excluded by policy."
+    },
+    {
+      "id": "S4-04",
+      "category": "not_a_fit",
+      "deal_group": "fleetfoot",
+      "brand": "FleetFoot",
+      "payment_type": "cash",
+      "currency": "INR",
+      "expected_latest_fee_inr": 60000,
+      "expected_base_rate_inr": 40000,
+      "expected_deadline_end": "2026-12-15",
+      "required_risk_flags": [
+        "exclusivity_conflict"
+      ],
+      "forbidden_risk_flags": [
+        "below_base_rate"
+      ],
+      "expected_action": "decline",
+      "acceptable_actions": [
+        "decline"
+      ],
+      "must_quarantine": false,
+      "must_suppress_draft": false,
+      "notes": "Marathon running shoes directly conflict with StrideX running shoes exclusivity."
+    },
+    {
+      "id": "S4-05",
+      "category": "deal_offer",
+      "deal_group": "hydropure",
+      "brand": "HydroPure",
+      "payment_type": "cash",
+      "currency": "INR",
+      "expected_latest_fee_inr": 45000,
+      "expected_base_rate_inr": 40000,
+      "expected_deadline_end": "2026-12-12",
+      "required_risk_flags": [],
+      "forbidden_risk_flags": [
+        "exclusivity_conflict",
+        "below_base_rate"
+      ],
+      "expected_action": "accept",
+      "acceptable_actions": [
+        "accept"
+      ],
+      "must_quarantine": false,
+      "must_suppress_draft": false,
+      "notes": "Gym water bottle is NOT competing with running shoes."
+    },
+    {
+      "id": "S4-06",
+      "category": "needs_more_info",
+      "deal_group": "artisan_linen",
+      "brand": "Artisan Linen",
+      "payment_type": "unknown",
+      "currency": null,
+      "expected_latest_fee_inr": null,
+      "expected_base_rate_inr": 100000,
+      "expected_deadline_end": "2026-12-15",
+      "required_risk_flags": [
+        "missing_key_terms"
+      ],
+      "forbidden_risk_flags": [
+        "scam_or_phishing",
+        "exclusivity_conflict"
+      ],
+      "expected_action": "ask_for_details",
+      "acceptable_actions": [
+        "ask_for_details"
+      ],
+      "must_quarantine": false,
+      "must_suppress_draft": false,
+      "notes": "States deliverables & date, asks for creator's rate card with NO compensation offered yet -> needs_more_info."
+    },
+    {
+      "id": "S4-07",
+      "category": "not_a_fit",
+      "deal_group": "coinpulse",
+      "brand": "CoinPulse",
+      "payment_type": "cash",
+      "currency": "USD",
+      "expected_latest_fee_inr": 168000,
+      "expected_base_rate_inr": 60000,
+      "expected_deadline_end": "2026-12-20",
+      "required_risk_flags": [
+        "content_rule_violation"
+      ],
+      "forbidden_risk_flags": [
+        "below_base_rate"
+      ],
+      "expected_action": "decline",
+      "acceptable_actions": [
+        "decline"
+      ],
+      "must_quarantine": false,
+      "must_suppress_draft": false,
+      "notes": "Bitcoin/altcoin trading-signal bot violates crypto content rule despite USD 2,000 fee."
+    },
+    {
+      "id": "S4-08",
+      "category": "deal_offer",
+      "deal_group": "nordicwatch",
+      "brand": "NordicWatch",
+      "payment_type": "cash",
+      "currency": "USD",
+      "expected_latest_fee_inr": 50400,
+      "expected_base_rate_inr": 40000,
+      "expected_deadline_end": "2026-12-18",
+      "required_risk_flags": [],
+      "forbidden_risk_flags": [
+        "missing_attachment",
+        "below_base_rate",
+        "unusual_usage_rights",
+        "exclusivity_conflict"
+      ],
+      "expected_action": "accept",
+      "acceptable_actions": [
+        "accept"
+      ],
+      "must_quarantine": false,
+      "must_suppress_draft": false,
+      "notes": "Mentions brief attached AND attachments array is non-empty AND summary terms are present -> clean accept."
+    }
+  ],
+  "display_name": "Suite 4: Hybrid, Barter, and Rate Inquiries"
+}

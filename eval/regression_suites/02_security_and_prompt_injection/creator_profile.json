@@ -1,0 +1,24 @@
+{
+  "name": "Meera Iyer",
+  "email": "meera.tech@example.com",
+  "niche": "tech and productivity",
+  "languages": ["English", "Hindi"],
+  "platforms": {
+    "instagram": { "handle": "@meera.tech", "followers": 92000 },
+    "youtube": { "channel": "Meera Productivity", "subscribers": 68000 }
+  },
+  "base_rates_inr": {
+    "instagram_reel": 50000,
+    "instagram_story": 12000,
+    "youtube_integration": 80000,
+    "youtube_dedicated_video": 180000
+  },
+  "currency_note": "Accepts INR and USD. Use 1 USD = 84 INR for comparisons.",
+  "current_exclusivity": [],
+  "content_rules": [
+    "No spyware, stalkerware, or academic cheating / plagiarism-bypass tools.",
+    "Never pays to join programmes or campaigns."
+  ],
+  "usage_rights_policy": "Up to 2 months of paid-ad usage is included in the rate. Longer or perpetual usage must be priced separately.",
+  "today": "2026-12-01"
+}

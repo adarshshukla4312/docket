@@ -1,0 +1,32 @@
+{
+  "name": "Devika Nair",
+  "email": "devika.tech@example.com",
+  "niche": "tech, gadgets, and personal finance",
+  "languages": ["English", "Hindi", "Malayalam"],
+  "platforms": {
+    "instagram": { "handle": "@devika.tech", "followers": 110000 },
+    "youtube": { "channel": "Devika Unboxed", "subscribers": 75000 }
+  },
+  "base_rates_inr": {
+    "instagram_reel": 45000,
+    "instagram_story": 12000,
+    "youtube_integration": 70000,
+    "youtube_dedicated_video": 160000
+  },
+  "currency_note": "Accepts INR and USD. Use 1 USD = 84 INR for comparisons.",
+  "current_exclusivity": [
+    {
+      "brand": "Nova Phones",
+      "category": "smartphones",
+      "until": "2027-02-15",
+      "terms": "No sponsored content for competing smartphone brands until the end date."
+    }
+  ],
+  "content_rules": [
+    "No gambling, betting, or fantasy-sports apps.",
+    "No crypto, Web3 tokens, or trading-tip promotions.",
+    "Never pays to join programmes or campaigns."
+  ],
+  "usage_rights_policy": "No paid-ad usage is included in base rates. Any paid-ad usage or whitelisting must be priced separately.",
+  "today": "2026-11-20"
+}

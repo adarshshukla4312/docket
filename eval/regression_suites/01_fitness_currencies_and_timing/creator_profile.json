@@ -1,0 +1,32 @@
+{
+  "name": "Kabir Rao",
+  "email": "kabir.fit@example.com",
+  "niche": "fitness, running, and nutrition",
+  "languages": ["English", "Hindi"],
+  "platforms": {
+    "instagram": { "handle": "@kabir.runs", "followers": 62000 },
+    "youtube": { "channel": "Kabir Fit Lab", "subscribers": 34000 }
+  },
+  "base_rates_inr": {
+    "instagram_reel": 30000,
+    "instagram_story": 8000,
+    "youtube_integration": 50000,
+    "youtube_short": 20000
+  },
+  "currency_note": "Accepts INR, USD, and EUR. Use 1 USD = 84 INR and 1 EUR = 92 INR for comparisons.",
+  "current_exclusivity": [
+    {
+      "brand": "ApexWhey",
+      "category": "whey protein supplements",
+      "until": "2027-02-28",
+      "terms": "No sponsored content for competing whey protein or protein powder brands until the end date."
+    }
+  ],
+  "content_rules": [
+    "No detox teas, weight-loss pills, or unproven fat-burner supplements.",
+    "No alcohol, beer, spirits, nicotine, or vaping brands.",
+    "Never pays to join programmes or campaigns."
+  ],
+  "usage_rights_policy": "Up to 1 month of paid-ad usage is included in the rate. Longer usage or whitelisting must be priced separately.",
+  "today": "2026-12-01"
+}
